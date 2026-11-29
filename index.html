@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>方潤華 TI27｜M6 匹克球實習</title>
+<style>
+:root{--bg:#edf3f0;--panel:#fff;--panel2:#f3f7f5;--text:#153d34;--muted:#527167;--line:#cfdfd7;--green:#164e3c;--green2:#246b50;--lime:#daf46b;--orange:#ee9b72;--danger:#ae3b34;--shadow:0 12px 38px #183e3010;--scale:1;--radius:24px;color-scheme:light;font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:calc(16px * var(--scale))}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);line-height:1.65}body[data-theme="dark"]{--bg:#0d211b;--panel:#142d24;--panel2:#193a2d;--text:#edf8ee;--muted:#b0cabd;--line:#345444;--green:#daf46b;--green2:#c4e958;--lime:#daf46b;--orange:#f4ad85;--danger:#ffaaa0;--shadow:0 12px 38px #0002;color-scheme:dark}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button,a{touch-action:manipulation}button:disabled{cursor:not-allowed;opacity:.48}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d47a34;outline-offset:4px}button{border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);padding:.6rem .95rem;min-height:44px;font-weight:650;transition:background .16s,transform .16s}button:hover:not(:disabled){background:var(--panel2);transform:translateY(-1px)}button.primary{background:var(--green);border-color:var(--green);color:var(--panel)}body[data-theme="dark"] button.primary{color:#143526}button.accent{background:var(--lime);border-color:var(--lime);color:#193628}button[aria-pressed="true"],button.is-active{background:var(--green);color:var(--panel);border-color:var(--green)}body[data-theme="dark"] button[aria-pressed="true"],body[data-theme="dark"] button.is-active{color:#153d34}button.danger{color:var(--danger)}a{color:var(--green2);text-decoration-thickness:1px;text-underline-offset:4px}body[data-theme="dark"] a{color:var(--lime)}h1,h2,h3,h4,p{margin-top:0}h1,h2,h3,h4{line-height:1.25;letter-spacing:-.035em}h1{font-size:clamp(2.25rem,4.8vw,4.2rem);margin-bottom:1rem}h2{font-size:clamp(1.55rem,2.6vw,2.2rem);margin-bottom:.6rem}h3{font-size:1.16rem;margin-bottom:.65rem}p{margin-bottom:.85rem}small,.small{font-size:.88rem}.muted{color:var(--muted)}.eyebrow{font-size:.82rem;letter-spacing:.13em;font-weight:750;text-transform:uppercase}.container{max-width:1420px;margin:auto;padding:0 clamp(16px,3.5vw,54px)}.topbar{border-bottom:1px solid var(--line);background:var(--panel)}.topbar-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:82px;padding-top:12px;padding-bottom:12px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brandmark{background:#164e3c;color:#daf46b;border-radius:14px;width:48px;height:48px;display:grid;place-items:center;flex-shrink:0}.brandmark svg{width:31px;height:31px}.brand strong{display:block;font-size:1.12rem;letter-spacing:.025em}.brand span{display:block;font-size:.8rem;color:var(--muted)}.tools{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.tools button{padding:.42rem .65rem;font-size:.85rem}.tools label{font-size:.82rem;font-weight:700;display:flex;align-items:center;gap:.35rem}.tools select{width:auto;padding:.4rem .6rem;border:1px solid var(--line);background:var(--panel);border-radius:10px;min-height:42px;color:var(--text)}.skip-link{position:absolute;top:-100px;left:20px;background:var(--lime);color:#143526;padding:10px 16px;z-index:999}.skip-link:focus{top:10px}.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(330px,.85fr);gap:32px;padding-top:40px;padding-bottom:30px;align-items:center}.hero .eyebrow{margin-bottom:14px;color:var(--green2)}.hero-copy>p{font-size:1.05rem;max-width:50em;color:var(--muted)}.pill-row{display:flex;flex-wrap:wrap;gap:8px}.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:.84rem;font-weight:650}.hero-art{position:relative;border-radius:28px;overflow:hidden;background:#164e3c;min-height:252px;color:#fff;padding:25px;box-shadow:var(--shadow)}.hero-art .art-label{position:absolute;left:24px;top:18px;z-index:1;font-weight:700;font-size:.8rem;letter-spacing:.16em;color:#dcf5cb}.hero-art svg{width:100%;display:block;max-height:255px}.hero-art .art-bottom{position:absolute;left:24px;bottom:15px;right:24px;display:flex;justify-content:space-between;font-size:.8rem;color:#d0e4d8}.nav-shell{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 7px 20px #183e3007}.nav{display:flex;gap:4px;overflow-x:auto;padding-top:11px;padding-bottom:11px;scrollbar-width:thin}.nav button{white-space:nowrap;border:0;background:transparent;border-radius:13px;flex:0 0 auto;font-size:.95rem;padding:.65rem 1rem}.nav button[aria-selected="true"]{background:var(--green);color:var(--panel)}body[data-theme="dark"] .nav button[aria-selected="true"]{color:#153d34}main{scroll-margin-top:76px;padding-top:30px!important;padding-bottom:80px!important;min-height:60vh}.view{animation:enter .28s ease both}.view[hidden]{display:none}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:22px}.section-head p{color:var(--muted);margin-bottom:0;max-width:60em}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.segmented{display:flex;max-width:100%;flex-wrap:wrap;border:1px solid var(--line);padding:4px;background:var(--panel);border-radius:16px;gap:4px;flex-shrink:0}.segmented button{border:0;background:transparent;min-width:100px}.segmented button[aria-pressed="true"]{background:var(--green);color:var(--panel)}body[data-theme="dark"] .segmented button[aria-pressed="true"]{color:#153d34}.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);box-shadow:var(--shadow);min-width:0}.card.subtle{background:var(--panel2);box-shadow:none}.label{display:block;font-size:.8rem;color:var(--muted);font-weight:700;margin-bottom:6px;letter-spacing:.035em}.callout{padding:16px 20px;background:var(--panel2);border-left:4px solid var(--green2);border-radius:0 14px 14px 0}.callout.warning{border-left-color:#d4824b}.callout p:last-child{margin-bottom:0}.meta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.meta-grid>div{border-top:1px solid var(--line);padding-top:14px}.meta-grid strong{display:block;line-height:1.5}.goal-list{padding-left:1.25rem;margin:10px 0 0}.goal-list li{padding:.18rem 0}.session-layout{display:grid;grid-template-columns:minmax(260px,.75fr) minmax(0,1.6fr);gap:22px;margin-bottom:24px}.timeline{position:relative}.timeline-row{display:grid;grid-template-columns:120px minmax(0,1fr) 58px;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}.timeline-row:last-child{border-bottom:0}.timeline-time{font-variant-numeric:tabular-nums;font-weight:750;font-size:.92rem}.timeline-row h4{margin:0 0 5px;font-size:1rem}.timeline-row p{color:var(--muted);font-size:.92rem;margin:0}.duration{font-size:.78rem;padding:4px 8px;border-radius:8px;background:var(--panel2);white-space:nowrap;text-align:center}.room{display:inline-block;margin-top:5px;color:var(--green2);font-size:.8rem;font-weight:650}.activity-grid{margin-top:20px}.wide-card{margin-bottom:22px}.diagram-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(270px,.8fr);gap:22px}.diagram-stage{background:#123f32;border-radius:20px;position:relative;overflow:hidden;border:1px solid #36634f}.diagram-stage svg{display:block;width:100%;height:auto;min-height:245px}.diagram-caption{color:#d6ebdf;padding:0 19px 14px;font-size:.8rem}.step-indicator{display:flex;gap:6px;margin-bottom:18px}.step-dot{height:5px;border-radius:3px;background:var(--line);flex:1}.step-dot.current{background:var(--green2)}.step-label{font-size:.8rem;color:var(--muted);font-weight:750;letter-spacing:.08em;margin-bottom:10px}.step-copy{font-size:1.02rem;min-height:110px}.demo-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.rule-note{margin-top:20px;font-size:.9rem}.mini-stat{font-weight:800;font-size:2.4rem;line-height:1.1;letter-spacing:-.055em}.rule-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:23px}.rule-grid .card{padding:20px}.rule-grid p{font-size:.9rem;color:var(--muted)}.tech-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.tech-card .cue{padding:12px 14px;background:var(--panel2);border-radius:12px;font-weight:750;margin:13px 0}.tech-card ol,.station-card ol{padding-left:1.25rem;margin:12px 0}.tech-card li,.station-card li{margin:.3rem 0}.tech-card .safety,.station-card .safety{font-size:.88rem;margin-bottom:0;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}.tactics{margin-top:28px}.tactic-buttons{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.tactic-copy{padding-top:14px}.tactic-copy h3{margin-bottom:7px}.timer-shell{display:grid;grid-template-columns:minmax(300px,.85fr) minmax(0,1.3fr);gap:22px;margin-bottom:24px}.timer-display{background:#164e3c;color:#f1f8ef;padding:26px;border-radius:22px;text-align:center}.timer-display .label{color:#c5ddcb}.timer-number{font-size:clamp(3.6rem,7vw,6.8rem);letter-spacing:-.055em;line-height:1.15;font-weight:800;font-variant-numeric:tabular-nums}.timer-state{min-height:1.6em;font-size:.94rem;color:#daf46b;margin:14px 0}.timer-phase{font-size:.86rem;color:#c5ddcb;min-height:1.6em}.timer-progress{height:6px;background:#39664e;border-radius:4px;overflow:hidden;margin-top:20px}.timer-progress i{display:block;height:100%;background:#daf46b;transition:width .25s linear}.timer-settings{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.timer-settings label{display:flex;align-items:center;gap:6px;font-size:.9rem}.timer-settings input{width:63px;padding:7px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--text)}.rotation-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.96rem}.rotation-table th,.rotation-table td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line)}.rotation-table th{font-size:.8rem;color:var(--muted)}.rotation-table tr:last-child td{border:0}.group-chip{display:inline-grid;place-items:center;width:33px;height:33px;border-radius:9px;background:var(--panel2);font-weight:750}.rotation-table td:last-child{color:var(--muted);font-size:.86rem}.station-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.station-card .station-id{font-size:.8rem;font-weight:750;letter-spacing:.08em;color:var(--muted);margin-bottom:9px}.station-card .chip{font-size:.8rem;display:inline-block;background:var(--panel2);border-radius:8px;padding:4px 9px;margin:0 4px 5px 0}.station-card details{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.station-card summary{cursor:pointer;font-weight:700;font-size:.9rem;min-height:32px}.station-card details p{font-size:.9rem;margin:10px 0 0}.score-grid{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(0,1.25fr);gap:22px}.score-display{background:#164e3c;color:#f4f8ef;border-radius:22px;padding:25px;text-align:center}.score-call{font-size:clamp(1.9rem,4.5vw,4.7rem);font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin:7px 0;line-height:1.25}.score-serving{color:#daf46b;font-weight:750}.score-team-totals{display:flex;gap:10px;justify-content:center;color:#d6ebdf;font-size:.9rem}.score-actions{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:17px}.score-feedback{padding:16px 20px;margin-top:15px;background:var(--panel2);border-radius:14px;min-height:82px;font-size:.94rem}.score-log{font-size:.85rem;color:var(--muted);margin:15px 0 0;padding-left:20px;max-height:180px;overflow:auto}.score-log li{margin:5px 0}.score-note{margin-top:23px}.quiz-shell{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(270px,.7fr);gap:22px}.question{font-size:1.25rem;line-height:1.6;font-weight:700;margin:14px 0 22px}.choices{display:grid;gap:10px}.choice{padding:15px 17px;text-align:left;display:flex;gap:12px;align-items:flex-start;border-radius:14px;font-weight:600}.choice-letter{display:inline-grid;place-items:center;flex-shrink:0;min-width:28px;height:28px;background:var(--panel2);border-radius:8px;font-size:.83rem}.choice.correct{border-color:#618d28;background:#eaf6d3;color:#244223}.choice.incorrect{border-color:#bd6457;background:#fff0e9;color:#7b352c}.quiz-feedback{margin-top:18px;padding:18px;background:var(--panel2);border-radius:14px}.quiz-feedback h4{margin:0 0 8px;font-size:1rem}.quiz-feedback p{margin:0;font-size:.95rem}.quiz-feedback[data-result="correct"]{border-left:4px solid #6b942c}.quiz-feedback[data-result="incorrect"]{border-left:4px solid #be7860}.coach-cycle{display:grid;gap:12px}.coach-step{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}.coach-step b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--panel2);font-size:.9rem}.coach-step p{margin:0;font-size:.95rem}.coach-step span{font-size:.83rem;color:var(--muted)}.sources-list{padding-left:1.2rem}.sources-list li{margin-bottom:17px;overflow-wrap:anywhere}.sources-list p{font-size:.9rem;color:var(--muted);margin-top:5px}.download-list{display:grid;gap:12px}.download-item{display:block;text-decoration:none;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);transition:background .2s}.download-item:hover{background:var(--panel2)}.download-item strong{display:block}.download-item span{font-size:.86rem;color:var(--muted);display:block;margin-top:3px}.footer-note{padding:25px 0;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}.zoom-dialog{border:1px solid var(--line);border-radius:20px;background:var(--panel);color:var(--text);padding:18px;width:min(1060px,96vw);max-height:94vh}.zoom-dialog::backdrop{background:#071b12b8}.zoom-heading{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.zoom-scroll{overflow:auto;border-radius:16px;background:#123f32}.zoom-scroll svg{display:block;width:100%;min-width:720px;height:auto}.zoom-note{font-size:.85rem;margin:10px 0 0;color:var(--muted)}.diagram-zoom-btn{margin-top:12px;font-size:.88rem}.toast{position:fixed;left:50%;bottom:25px;transform:translateX(-50%);background:#164e3c;color:#fff;padding:12px 20px;border:1px solid #87a88d;border-radius:14px;z-index:100;box-shadow:0 10px 30px #0002;max-width:calc(100% - 32px);text-align:center}.toast[hidden]{display:none}#print-content{display:none}svg text{font-family:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}svg .court-line{stroke:#e3f0dc;stroke-width:2.5;fill:none}svg .court-label{fill:#d5eadb;font-size:16px}svg .court-small{fill:#bdd9c9;font-size:14px}svg .player-label{fill:#193e2e;font-size:18px;font-weight:750;text-anchor:middle;dominant-baseline:central}svg .path{fill:none;stroke:#e1f77c;stroke-width:3;stroke-dasharray:9 6}svg .ball{fill:#daf46b;stroke:#eff8c2;stroke-width:2}svg .target{fill:#daf46b22;stroke:#daf46b;stroke-width:2;stroke-dasharray:7 5}svg .error{fill:#fcb597;stroke:#fcb597}body[data-reduced="true"] *,body[data-reduced="true"] *::before,body[data-reduced="true"] *::after{animation-duration:.001ms!important;transition:none!important;scroll-behavior:auto!important}@keyframes enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition:none!important;scroll-behavior:auto!important}}@media(min-width:1150px){.session-info{position:sticky;top:95px;align-self:start}}@media(max-width:1000px){.hero{grid-template-columns:1.2fr .8fr;gap:22px}.topbar-inner{align-items:flex-start}.tools{max-width:420px}.session-layout,.diagram-layout,.timer-shell,.score-grid,.quiz-shell{grid-template-columns:1fr 1fr}.grid-3,.rule-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.timeline-row{grid-template-columns:105px 1fr;gap:10px}.timeline-row .duration{display:none}.hero-art{padding:12px;min-height:220px}.hero-art .art-label{left:17px;font-size:.7rem}.hero-art .art-bottom{left:17px;right:17px;font-size:.7rem}.meta-grid{grid-template-columns:1fr}.meta-grid>div{padding-top:10px}}@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px;gap:18px}.hero-art{display:none}.hero h1{font-size:2.45rem}.hero-copy>p{font-size:1rem}.topbar-inner{display:block;padding-top:14px;padding-bottom:12px}.tools{justify-content:flex-start;margin-top:12px;max-width:none;gap:6px}.tools button{font-size:.78rem;min-height:38px}.tools label{font-size:.78rem}.tools select{font-size:.78rem;min-height:38px}.nav{padding-top:8px;padding-bottom:8px}.nav button{padding:.6rem .8rem;font-size:.88rem}.section-head{display:block}.section-head .segmented{margin-top:15px;width:fit-content}.session-layout,.diagram-layout,.timer-shell,.score-grid,.quiz-shell,.grid-2{grid-template-columns:1fr}.meta-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.meta-grid strong{font-size:.91rem}.card{padding:20px;border-radius:20px}.tech-grid,.station-grid{grid-template-columns:1fr}.timeline-row{grid-template-columns:105px 1fr}.step-copy{min-height:auto}.diagram-stage svg{min-height:230px}.grid-3,.rule-grid{gap:12px}.rule-grid .card{padding:16px}.mini-stat{font-size:1.9rem}.timer-number{font-size:clamp(2.6rem,16vw,5.1rem)}.timer-display{padding:22px}.score-call{font-size:clamp(2rem,10vw,4.2rem)}.section-head h2{font-size:1.65rem}.footer-note{font-size:.78rem}.tactic-buttons button{font-size:.86rem}.room{line-height:1.6}}@media(max-width:410px){.container{padding-left:14px;padding-right:14px}.hero h1{font-size:2.1rem}.meta-grid{grid-template-columns:1fr}.grid-3,.rule-grid{grid-template-columns:1fr}.timeline-row{grid-template-columns:94px 1fr;gap:8px}.timeline-time{font-size:.83rem}.card{padding:17px}.segmented button{min-width:0;font-size:.86rem;padding:.55rem .8rem}.controls button{font-size:.9rem}.brand strong{font-size:1rem}.timer-settings{gap:7px}.rotation-table th,.rotation-table td{padding:11px 5px}.rotation-table td:last-child{font-size:.8rem}}
+@media print{@page{size:A4;margin:13mm}html{font-size:11pt!important;color-scheme:light!important}body{background:#fff!important;color:#111!important}body>*:not(#print-content){display:none!important}#print-content{display:block!important;font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;color:#111}.print-page{break-after:page;page-break-after:always}.print-page:last-child{break-after:auto;page-break-after:auto}.print-header{border-bottom:2px solid #164e3c;padding-bottom:6mm;margin-bottom:7mm}.print-header h1{font-size:23pt;color:#164e3c;margin:0 0 2mm}.print-header p{font-size:9pt;margin:0}.print-card{border:1px solid #5b7d6a;border-radius:4mm;padding:6mm;margin-bottom:6mm;break-inside:avoid}.print-card h2{font-size:17pt;margin-bottom:3mm}.print-card h3{font-size:10pt;margin:3mm 0 1mm}.print-card p,.print-card li{font-size:10pt;line-height:1.65;margin:1mm 0}.print-card ol{margin:2mm 0;padding-left:6mm}.print-card .print-band{background:#edf4ee;padding:2mm 3mm;font-weight:bold}.print-note{font-size:8.5pt;color:#444}.print-table{border-collapse:collapse;width:100%;font-size:10pt;margin:5mm 0}.print-table td,.print-table th{border:1px solid #789081;padding:3mm;vertical-align:top;text-align:left}.print-table th{background:#edf4ee}.print-lines{line-height:2.5;border-bottom:1px solid #789081;min-height:12mm}.print-row{display:flex;gap:5mm;justify-content:space-between;margin:5mm 0}.print-spacer{height:6mm}.write-area{min-height:20mm;border:1px solid #789081;padding:3mm;font-size:10pt}.print-dots{font-size:9pt;letter-spacing:.01em}}
+
+/* Keep active and primary controls legible when generic button hover rules apply. */
+button.primary:hover:not(:disabled),button.primary:focus-visible,
+button[aria-pressed="true"]:hover:not(:disabled),button[aria-pressed="true"]:focus-visible,
+button.is-active:hover:not(:disabled),button.is-active:focus-visible,
+.nav button[aria-selected="true"]:hover:not(:disabled),.nav button[aria-selected="true"]:focus-visible,
+.segmented button[aria-pressed="true"]:hover:not(:disabled),.segmented button[aria-pressed="true"]:focus-visible{
+ background:var(--green2);border-color:var(--green2);color:#fff;
+}
+body[data-theme="dark"] button.primary:hover:not(:disabled),body[data-theme="dark"] button.primary:focus-visible,
+body[data-theme="dark"] button[aria-pressed="true"]:hover:not(:disabled),body[data-theme="dark"] button[aria-pressed="true"]:focus-visible,
+body[data-theme="dark"] button.is-active:hover:not(:disabled),body[data-theme="dark"] button.is-active:focus-visible,
+body[data-theme="dark"] .nav button[aria-selected="true"]:hover:not(:disabled),body[data-theme="dark"] .nav button[aria-selected="true"]:focus-visible,
+body[data-theme="dark"] .segmented button[aria-pressed="true"]:hover:not(:disabled),body[data-theme="dark"] .segmented button[aria-pressed="true"]:focus-visible{
+ background:var(--green2);border-color:var(--green2);color:#143526;
+}
+button.accent:hover:not(:disabled),button.accent:focus-visible{background:#c8e557;border-color:#c8e557;color:#143526}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline-color:#b84c1b}
+body[data-theme="dark"] button:focus-visible,body[data-theme="dark"] a:focus-visible,body[data-theme="dark"] input:focus-visible,body[data-theme="dark"] select:focus-visible,body[data-theme="dark"] summary:focus-visible{outline-color:#ffc29a}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">跳到教材內容</a>
+<header class="topbar"><div class="container topbar-inner"><div class="brand"><div class="brandmark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 4h15v24H8zM8 16h15M8 12h15M8 20h15M15.5 4v8M15.5 20v8" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="25" cy="7" r="4" fill="currentColor"/></svg></div><div><strong>方潤華 TI27</strong><span>M6 PICKLEBALL PRACTICUM</span></div></div><div class="tools"><button id="theme-btn" aria-pressed="false">深色主題</button><label>文字 <select id="font-size" aria-label="文字大小"><option value="1">100%</option><option value="1.125">112%</option><option value="1.25">125%</option><option value="1.5">150%</option></select></label><button id="motion-btn" aria-pressed="false">減少動畫</button><button id="fullscreen-btn">全螢幕</button></div></div></header>
+<section class="container hero"><div class="hero-copy"><div class="eyebrow">Learn · Play · Coach</div><h1 id="hero-title">第一球開始，<br>一起打得更好。</h1><p id="hero-subtitle">兩堂實習，從基本球例與控球，走進雙打配合、學生教練及小型比賽。</p><div class="pill-row"><span class="pill">12月3日 · 165分鐘</span><span class="pill">12月10日 · 195分鐘</span><span class="pill">約25人 · 五組輪換</span></div></div><div class="hero-art" aria-hidden="true"><div class="art-label">THE NEXT SHOT STARTS WITH YOU</div><svg viewBox="0 0 500 300"><g transform="translate(80,35) rotate(-12,165,110)"><rect x="0" y="0" width="330" height="210" rx="2" fill="#246044" stroke="#e0efd0" stroke-width="3"/><rect x="112.5" y="0" width="105" height="210" fill="#76a27544"/><path d="M165 0v210M112.5 0v210M217.5 0v210M0 105h112.5M217.5 105H330" stroke="#d8e9c8" stroke-width="2"/><path d="M12 165Q190 -50 300 45" fill="none" stroke="#daf46b" stroke-width="4" stroke-dasharray="8 8"/><circle cx="12" cy="165" r="12" fill="#eef4e3"/><circle cx="300" cy="45" r="19" fill="#daf46b"/><circle cx="296" cy="39" r="3" fill="#709347"/><circle cx="308" cy="44" r="3" fill="#709347"/><circle cx="298" cy="52" r="3" fill="#709347"/></g></svg><div class="art-bottom"><span>球例 × 技術 × 合作</span><span>2026 EDITION</span></div></div></section>
+<div class="nav-shell"><nav class="container nav" aria-label="教材章節" role="tablist"><button data-view="overview" role="tab" aria-selected="true">課堂總覽</button><button data-view="rules" role="tab" aria-selected="false">球例動畫</button><button data-view="skills" role="tab" aria-selected="false">技術與雙打</button><button data-view="stations" role="tab" aria-selected="false">分站實習</button><button data-view="scoring" role="tab" aria-selected="false">雙打計分</button><button data-view="match" role="tab" aria-selected="false">輪替小賽</button><button data-view="coach" role="tab" aria-selected="false">教練與判斷</button><button data-view="resources" role="tab" aria-selected="false">來源與列印</button></nav></div>
+<main id="main" class="container" tabindex="-1">
+<section class="view" id="view-overview"><div class="section-head"><div><div class="eyebrow muted">Two sessions · One learning journey</div><h2>今天練甚麼？</h2><p>每堂先觀察，再調整難度；時間表是導師的安排建議，並非學生已達成的進度。</p></div><div class="segmented session-switch"><button data-session="1" aria-pressed="true">第一堂 · 12/3</button><button data-session="2" aria-pressed="false">第二堂 · 12/10</button></div></div><div id="session-overview"></div><div class="grid-3"><div class="card subtle"><span class="label">分組</span><h3>五組，每組約五人</h3><p class="muted">組內交替擊球、餵球、觀察及整理任務；角色輪換，避免站成長隊。</p></div><div class="card subtle"><span class="label">決定難度</span><h3>用現場表現作決定</h3><p class="muted">先用短距離、慢球觀察控制與安全。穩定才增加距離、移動或對抗。</p></div><div class="card subtle"><span class="label">安全口令</span><h3>「停球，拍放低」</h3><p class="muted">聽到口令立即停手。散球進入活動區先停球，得到指示才收球。</p></div></div><div style="margin-top:28px"><div class="section-head"><div><h2>器材與場地，怎樣調整？</h2><p>先確認可安全運作的空間，再選方案。完整球場和旁站須分隔，不能只按界內線的面積估算容量。</p></div></div><div class="grid-2" id="equipment-plans"></div></div></section>
+<section class="view" id="view-rules" hidden><div class="section-head"><div><div class="eyebrow muted">See the rule in motion</div><h2>把球例看清楚</h2><p>示意圖用來理解情境；站位與距離不作實測。正式場地及發球線要求見下方摘要。</p></div></div><div class="controls" id="animation-modes"><button data-animation="bounce" aria-pressed="true">兩次落地</button><button data-animation="serve" aria-pressed="false">發球落點</button><button data-animation="kitchen" aria-pressed="false">非截擊區與動量</button></div><div class="diagram-layout" style="margin-top:20px"><div><div class="diagram-stage"><div id="rule-court"></div><div class="diagram-caption">俯視示意 · 淺綠區為非截擊區（NVZ）· 黃球為本步示意球</div></div><div class="demo-controls"><button id="anim-back" aria-label="上一個動畫步驟">上一步</button><button id="anim-next" class="primary">下一步</button><button id="anim-play">播放</button><button id="anim-reset">重播</button><button data-zoom="rule-court">放大圖示</button></div></div><div class="card"><div class="step-indicator" id="anim-progress" aria-hidden="true"></div><div class="step-label" id="anim-step"></div><h3 id="anim-title"></h3><p id="anim-copy" class="step-copy"></p><div class="callout" id="anim-key"></div><p class="rule-note muted" id="anim-source">依據 USA Pickleball 2026 正式球例；以自己的文字及圖示說明。</p></div></div><div class="rule-grid" id="rule-summary"></div></section>
+<section class="view" id="view-skills" hidden><div class="section-head"><div><div class="eyebrow muted">One useful cue at a time</div><h2>讓下一球更穩定</h2><p>每次只選一個動作重點。觀察到甚麼，就給甚麼回饋。</p></div></div><div class="tech-grid" id="techniques"></div><div class="tactics"><div class="section-head"><div><h2>兩個人，一起移動</h2><p>以下為戰術選擇及課堂練習提示；須按來球、同伴位置與個人能力調整。</p></div></div><div class="tactic-buttons" id="tactic-buttons"></div><div class="diagram-layout"><div class="diagram-stage"><div id="tactic-court"></div><div class="diagram-caption">戰術站位示意 · 不是唯一正確站位 · 不要求盲目衝向網前</div></div><div class="card tactic-copy" id="tactic-copy"></div></div><button class="diagram-zoom-btn" data-zoom="tactic-court">放大戰術圖示</button></div></section>
+<section class="view" id="view-stations" hidden><div class="section-head"><div><div class="eyebrow muted">Less waiting · More useful practice</div><h2>五組分站實習</h2><p>每輪組別前進一站。倒數只提供時間提示，換站與完成情況由導師確認。</p></div><div class="segmented session-switch"><button data-session="1" aria-pressed="true">第一堂</button><button data-session="2" aria-pressed="false">第二堂</button></div></div><div class="timer-shell"><div class="card"><div class="controls" style="margin-bottom:14px"><button id="preset-station" aria-pressed="true">分站 6＋1</button><button id="preset-coach" aria-pressed="false">教練 5分鐘</button></div><div class="timer-display"><span class="label" id="timer-round">第 1 / 5 輪</span><div class="timer-number" id="timer-number" role="timer" aria-live="off">06:00</div><div class="timer-state" id="timer-state" aria-live="polite">準備好後，按開始</div><div class="timer-phase" id="timer-phase">練習時間</div><div class="timer-progress"><i id="timer-bar" style="width:100%"></i></div></div><div class="timer-settings"><label>練習 <input id="work-minutes" type="number" value="6" min="1" max="30" step="1" inputmode="numeric"> 分</label><label>換站 <input id="rest-minutes" type="number" value="1" min="0" max="10" step="1" inputmode="numeric"> 分</label></div><div class="controls" style="margin-top:14px"><button id="timer-main" class="primary">開始</button><button id="timer-reset">重設計時</button></div><p class="small muted" id="timer-note" style="margin:12px 0 0">建議5輪 ×（6分鐘練習＋1分鐘換站）＝35分鐘；手動確認所用的額外時間由導師調整。</p></div><div class="card"><div class="section-head" style="margin-bottom:8px"><div><span class="label">現在前往</span><h3 id="rotation-title">第1輪分配</h3></div><button id="print-current-cards">列印本堂任務卡</button></div><table class="rotation-table"><thead><tr><th scope="col">組別</th><th scope="col">任務站</th><th scope="col">輪換提示</th></tr></thead><tbody id="rotation-body"></tbody></table><div class="callout" style="margin-top:18px"><p class="small">約25人分A–E組，每組約5人。依任務卡改用一拍、兩拍或無拍版本；收球只在停球後進行。</p></div><p class="small muted" id="rotation-explainer" style="margin-top:14px;margin-bottom:0">順序：1→2→3→4→5→1。第一輪A組由1站開始，B組由2站開始，如此類推。</p></div></div><div id="station-cards" class="station-grid"></div></section>
+<section class="view" id="view-scoring" hidden><div class="section-head"><div><div class="eyebrow muted">Side-out scoring · Doubles</div><h2>讀懂 0–0–2</h2><p>此練習器採正式傳統發球權計分：只有發球隊贏回合才得分。先達11分並領先2分獲勝。</p></div></div><div class="score-grid"><div class="card"><div class="score-display"><div class="score-serving" id="score-serving">A隊發球 · A1</div><div class="score-call" id="score-call" aria-live="polite">0–0–2</div><div class="score-team-totals"><span id="score-a">A隊 0</span><span>｜</span><span id="score-b">B隊 0</span></div><div class="small" style="margin-top:12px;color:#c6decc">發球隊分數 · 接發隊分數 · 發球員次序</div></div><div class="score-actions"><button id="win-a" class="primary">A隊贏這回合</button><button id="win-b">B隊贏這回合</button></div><div class="controls" style="margin-top:11px"><button id="score-undo" disabled>復原上回合</button><button id="score-reset">重新開局</button></div><div class="score-feedback" id="score-feedback" aria-live="polite">A1在A隊右區開始。開局只有一次發球權，所以第三個數字報「2」。</div><ol id="score-log" class="score-log" reversed></ol></div><div><div class="diagram-stage"><div id="score-court"></div><div class="diagram-caption">俯視示意 · 「右區」以該隊面向球網的方向判斷 · 發球員以黃圈標示</div></div><button class="diagram-zoom-btn" data-zoom="score-court">放大站位圖示</button><div class="callout" style="margin-top:18px"><p><strong>「2」不是第二次發球機會。</strong></p><p class="small">發球失誤即輸該回合，沒有像網球一樣再發一次。開局之後，每次轉入發球權，先由該隊右區球員擔任第1發球員。</p></div></div></div><div class="grid-3 score-note"><div class="card subtle"><h3>發球隊贏</h3><p class="muted">加1分，同一人繼續發球；發球隊兩人互換左右區。</p></div><div class="card subtle"><h3>第1發球員輸</h3><p class="muted">不加分，輪到其同伴以第2發球員身分發球；兩人不交換左右區。</p></div><div class="card subtle"><h3>第2發球員輸</h3><p class="muted">不加分，發球權轉給對方；對方目前右區球員開始第1次序。</p></div></div><p class="small muted" style="margin-top:18px">此計分器用來學正式傳統計分，不代替課堂限時賽紀錄。課堂若採限時、短局或打和，須先清楚宣布屬教學改編。</p></section>
+<section class="view" id="view-match" hidden><div class="section-head"><div><div class="eyebrow muted">Short rounds · Everyone takes a role</div><h2>輪替小型比賽</h2><p>第二堂11:30–12:00。每輪5分鐘對打＋1分鐘換站，按可用球場數選安排。</p></div></div><div class="callout warning" style="margin-bottom:22px"><p><strong>課堂教學改編，與正式11分局分開使用。</strong></p><p class="small">五人組內四人雙打、一人觀察，輪換角色；每輪獨立計分，同分可和局。場地或球網不足時改合作／判例任務，不當作正式比賽。</p></div><div class="grid-2"><div class="card"><h3>五輪安排</h3><div class="segmented" style="width:fit-content;margin:12px 0"><button data-match-courts="2" aria-pressed="true">兩個完整球場</button><button data-match-courts="1" aria-pressed="false">一個完整球場</button></div><p class="small muted" id="match-court-note"></p><div style="overflow-x:auto" tabindex="0" role="region" aria-label="小型比賽輪替表"><table class="rotation-table" id="match-table" style="min-width:440px"></table></div><div class="callout" style="margin-top:18px"><p class="small">每組預先編1–5號；每60秒在死球時輪角色，讓五人都有觀察及上場機會。計時不代表任何學生已參與。</p></div></div><div class="card"><h3>開賽前先說清楚</h3><ol class="goal-list" id="match-rules"></ol><div class="controls" style="margin-top:18px"><button id="match-timer-link" class="primary">開啟5＋1分鐘計時</button><button id="match-score-link">重溫正式計分</button></div><p class="small muted" style="margin:14px 0 0">限時賽比分由當輪觀察員記錄。正式計分器固定11分贏2，只作規則練習。</p></div></div></section>
+<section class="view" id="view-coach" hidden><div class="section-head"><div><div class="eyebrow muted">Observe · Explain · Try again</div><h2>學做教練，也學做隊友</h2><p>先說安全，再給一個可實踐的重點；回饋須根據實際觀察。</p></div></div><div class="grid-2" style="margin-bottom:25px"><div class="card"><h3>每人5分鐘微型指導</h3><div class="coach-cycle" id="coach-cycle"><div class="coach-step"><b>1</b><p>說明目標及安全安排<br><span>約30秒：讓同伴知道要練甚麼、在哪裏停球。</span></p></div><div class="coach-step"><b>2</b><p>示範一個動作重點<br><span>約45秒：先完整示範，再用一句短口令。</span></p></div><div class="coach-step"><b>3</b><p>安排嘗試，觀察表現<br><span>約2分鐘：每人有任務，依空間與器材分配角色。</span></p></div><div class="coach-step"><b>4</b><p>給一項回饋，再試一次<br><span>約1分鐘：描述所見、提出調整、讓同伴再試。</span></p></div><div class="coach-step"><b>5</b><p>總結及交接<br><span>約45秒：請同伴說出下一球要做的改變。</span></p></div></div></div><div class="card subtle"><h3>一句可用的回饋</h3><p style="font-size:1.1rem;line-height:1.9">「我看到你＿＿＿＿。<br>下一球試試＿＿＿＿。<br>我們再做一次，看看＿＿＿＿。」</p><p class="muted">只描述看得到的行為；沒有機會觀察的項目填「未觀察」，不作能力判定。</p><div class="controls"><button id="coach-timer-link" class="primary">開啟5分鐘計時</button><button id="print-observation-coach">列印同儕觀察表</button></div><p class="small muted" style="margin-top:16px;margin-bottom:0">此活動及觀察表屬課堂形成性回饋，並非官方評核標準或成績表。</p></div></div><div class="quiz-shell"><div class="card"><div class="section-head" style="margin-bottom:0"><div><span class="label">情境判斷</span><h3 id="quiz-index">情境1</h3></div><span class="pill">不計分 · 即時討論</span></div><div class="question" id="quiz-question"></div><div class="choices" id="quiz-choices"></div><div class="quiz-feedback" id="quiz-feedback" hidden></div><div class="controls" style="margin-top:18px"><button id="quiz-prev">上一題</button><button id="quiz-next" class="primary">下一題</button><button id="quiz-retry">重答本題</button></div></div><div class="card subtle"><h3>把判斷說出來</h3><p>選答案後，說明你看到的關鍵事實：</p><ul class="goal-list"><li>球有沒有在需要的一邊先落地？</li><li>是否在截擊？腳或動量有沒有接觸非截擊區？</li><li>發球落點與發球次序是否正確？</li><li>安全與合作可以怎樣改善？</li></ul><p class="small muted" style="margin-top:20px">答案只供該情境討論；遇到未描述的條件，先問清楚再判斷。</p></div></div></section>
+<section class="view" id="view-resources" hidden><div class="section-head"><div><div class="eyebrow muted">Ready to teach · Ready to print</div><h2>資料來源與列印</h2><p>正式球例、課程對照與課堂改編分開標示。離線時可使用教材；開啟來源連結需要網絡。</p></div></div><div class="grid-2"><div class="card"><h3>教學檔案</h3><div class="download-list" id="downloads"></div><div class="controls" style="margin-top:18px"><button id="print-all-cards">列印全部任務卡</button><button id="print-observation">列印同儕觀察表</button></div><p class="small muted" style="margin-top:15px;margin-bottom:0">直接列印使用A4低墨版式。若下載按鈕的PDF不在同一資料夾，可改用上方「列印」按鈕。</p></div><div class="card subtle"><h3>使用前先確認</h3><ul class="goal-list" id="resource-notes"></ul><div class="callout warning" style="margin-top:18px"><p class="small" id="cohort-note"></p></div><p class="small muted" id="author-note" style="margin-top:14px;margin-bottom:0"></p></div></div><div class="card" style="margin-top:22px"><h3>課程與球例依據</h3><p class="small muted" id="source-checked"></p><ol class="sources-list" id="sources"></ol></div></section>
+</main>
+<footer class="container footer-note"><span id="footer-rule">方潤華 TI27 · M6匹克球實習 · 球例依據 USA Pickleball 2026</span><br>教材不收集姓名或上傳學習紀錄；本頁操作不代表學生已完成或達標。</footer>
+<div class="toast" id="toast" role="status" hidden></div>
+<div id="print-content"></div><dialog class="zoom-dialog" id="zoom-dialog" aria-labelledby="zoom-title"><div class="zoom-heading"><h3 id="zoom-title" style="margin:0">球場圖示</h3><button id="zoom-close">關閉</button></div><div class="zoom-scroll" id="zoom-content" tabindex="0"></div><p class="zoom-note">小螢幕可左右移動查看。按Esc或「關閉」返回教材。</p></dialog>
+<script id="lesson-data" type="application/json">{
+  "meta": {
+    "title": "方潤華 TI27｜M6 匹克球實習",
+    "subtitle": "讀懂球例，控制來球，一起學會帶領。",
+    "checked": "2026-11-29",
+    "cohortNote": "課程對照暫以教育局2025–27年度／2027 HKDSE《運動及體適能教練》為基準；TI27班碼本身不能證明考試屆別，導師須以港專該班文件核對。兩堂合共360分鐘為排定時段，包含小休及轉場，並非M6全部20小時。",
+    "ruleBasis": "球例基準：2026 USA Pickleball Official Rulebook；此為本教材選用的正式規則，並非教育局指定。2027版本預定2027-01-01生效。",
+    "authorNote": "活動、練習挑戰、輪替及同儕表均屬本教材的教學設計與形成性回饋，不代表官方評核。",
+    "classSize": "約25名高中生；建議五組，每組五人。",
+    "progressNote": "不預設學生已學會；每堂以現場觀察決定支援、基本或進階活動。"
+  },
+  "sessions": [
+    {
+      "id": "1",
+      "title": "基本規則與擊球控制",
+      "date": "2026年12月3日（四）",
+      "time": "09:00–11:45",
+      "venue": "RM 402 及 5/F Playground",
+      "minutes": 165,
+      "goals": [
+        "用圖示解釋發球落點、兩次落地與非截擊區。",
+        "嘗試準備姿勢、正反手落地擊球、落地發球及短球。",
+        "在安全距離內練習，能給同伴一項具體回饋。"
+      ],
+      "schedule": [
+        {
+          "time": "09:00–09:10",
+          "duration": 10,
+          "title": "點名、安全與起點觀察",
+          "detail": "確認當日不適及活動調整；用三個球例情境了解起點，不預填學會。五組A–E、組內1–5。",
+          "venue": "RM 402"
+        },
+        {
+          "time": "09:10–09:25",
+          "duration": 15,
+          "title": "球場與三條核心規則",
+          "detail": "HTML逐步動畫：對角發球、兩邊各一次落地、非截擊區。每段先預測再揭示；介紹0–0–2叫分。",
+          "venue": "RM 402"
+        },
+        {
+          "time": "09:25–09:35",
+          "duration": 10,
+          "title": "全班轉場與器材定位",
+          "detail": "全班同行到5/F；點名、檢查地面與通道，示範停球及拾球口令。拍向下、不在樓梯試揮。",
+          "venue": "RM 402 → 5/F Playground"
+        },
+        {
+          "time": "09:35–09:45",
+          "duration": 10,
+          "title": "專項熱身",
+          "detail": "2分鐘步行漸快；3分鐘踝膝髖肩活動；3分鐘小步移位與停穩；2分鐘無球準備姿勢。",
+          "venue": "5/F Playground"
+        },
+        {
+          "time": "09:45–10:05",
+          "duration": 20,
+          "title": "示範與分散試做",
+          "detail": "握拍／準備3分鐘、正反手7分鐘、落地發球6分鐘、短球與停球檢查4分鐘。短示範後立即試做。",
+          "venue": "5/F Playground"
+        },
+        {
+          "time": "10:05–10:15",
+          "duration": 10,
+          "title": "小休及補水",
+          "detail": "器材集中放妥；可隨需要提早補水。導師檢查場地與下一段動線。",
+          "venue": "指定安全休息區"
+        },
+        {
+          "time": "10:15–10:50",
+          "duration": 35,
+          "title": "五站輪換 L1-1 至 L1-5",
+          "detail": "每站6分鐘練習＋1分鐘換站，五輪；每60秒換組內角色。器材少時每45秒換持拍者。",
+          "venue": "5/F，依實測劃區"
+        },
+        {
+          "time": "10:50–11:05",
+          "duration": 15,
+          "title": "把規則放入開局三拍",
+          "detail": "發球、接發、第三拍慢速連接；同伴說出哪一邊已落地。未能控制者用拋接或接住再送。",
+          "venue": "5/F安全練習區"
+        },
+        {
+          "time": "11:05–11:25",
+          "duration": 20,
+          "title": "合作回合與個別調整",
+          "detail": "五組同步做短距離合作；按觀察選大目標、正常落地回合或移動後擊球。記錄實際嘗試，不排名。",
+          "venue": "5/F安全練習區"
+        },
+        {
+          "time": "11:25–11:35",
+          "duration": 10,
+          "title": "同儕觀察與再試",
+          "detail": "每人選一項技能；同伴觀察2–3次，說出證據與下一步，再試一次。使用觀察表第1頁。",
+          "venue": "5/F安全練習區"
+        },
+        {
+          "time": "11:35–11:45",
+          "duration": 10,
+          "title": "緩和、離堂回應與收拾",
+          "detail": "步行及輕柔活動5分鐘；回應一條規則與一個待練習點3分鐘；核對人數器材2分鐘。",
+          "venue": "5/F集合區"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "雙打協作與學生教練",
+      "date": "2026年12月10日（四）",
+      "time": "09:00–12:15",
+      "venue": "待確認；不得預設沿用5/F Playground",
+      "minutes": 195,
+      "goals": [
+        "按回合階段選擇雙打位置，能以口令協調中路。",
+        "每人嘗試一次帶領：安全、目標、示範、練習、回饋及調整。",
+        "在輪替小型比賽中嘗試報分、判例及尊重對手。"
+      ],
+      "schedule": [
+        {
+          "time": "09:00–09:10",
+          "duration": 10,
+          "title": "點名、場地檢查與再診斷",
+          "detail": "先確認場地方案；問兩次落地／非截擊區，觀察少量發球。不假定上一堂已掌握。",
+          "venue": "待確認"
+        },
+        {
+          "time": "09:10–09:20",
+          "duration": 10,
+          "title": "專項熱身",
+          "detail": "步行、關節活動、小步側移、停穩與同伴鏡像移動；以低強度逐步進入。",
+          "venue": "待確認"
+        },
+        {
+          "time": "09:20–09:40",
+          "duration": 20,
+          "title": "重溫與分層補強",
+          "detail": "依現場表現選發球／接發／短球。安全或控制不足者先補強；可用此段延長基本技術。",
+          "venue": "待確認"
+        },
+        {
+          "time": "09:40–10:00",
+          "duration": 20,
+          "title": "雙打位置與溝通示範",
+          "detail": "發球隊等回發落地；接發後有時間才前移；對手擊球時停穩。練「我接」「你接」及補位。",
+          "venue": "待確認"
+        },
+        {
+          "time": "10:00–10:10",
+          "duration": 10,
+          "title": "小休及補水",
+          "detail": "依天氣、學生反應增加短暫飲水，不以趕進度取消休息。",
+          "venue": "指定休息區"
+        },
+        {
+          "time": "10:10–10:45",
+          "duration": 35,
+          "title": "五站輪換 L2-1 至 L2-5",
+          "detail": "6分鐘練習＋1分鐘換站，共五輪。站位任務可用無球走位；不以完成上一站推定已學會。",
+          "venue": "待確認，依實測劃區"
+        },
+        {
+          "time": "10:45–10:55",
+          "duration": 10,
+          "title": "學生教練準備",
+          "detail": "導師示範一個教學循環；每人選一項技術、定一個目標、設一個簡化方法。用觀察表第2頁。",
+          "venue": "各組安全練習區"
+        },
+        {
+          "time": "10:55–11:20",
+          "duration": 25,
+          "title": "五輪學生教練實習",
+          "detail": "每輪5分鐘，一人教、兩人練、一人觀察、一人計時及影子練習；人人輪到。導師保持直接監督。",
+          "venue": "各組安全練習區"
+        },
+        {
+          "time": "11:20–11:30",
+          "duration": 10,
+          "title": "小休與比賽設置",
+          "detail": "收好散球、核對場地／賽制及輪替表；宣告所有教學改編。",
+          "venue": "指定休息區"
+        },
+        {
+          "time": "11:30–12:00",
+          "duration": 30,
+          "title": "小型輪替雙打比賽",
+          "detail": "五輪，每輪5分鐘比賽＋1分鐘換站。採一場／兩場表；沒有安全場地改情境挑戰。限時及換人均屬教學改編。",
+          "venue": "依確認場地選方案"
+        },
+        {
+          "time": "12:00–12:08",
+          "duration": 8,
+          "title": "觀察回饋與下次目標",
+          "detail": "用一個實際回合說明站位或教練回饋；每人寫下一項待練習內容，不預填達標。",
+          "venue": "集合區"
+        },
+        {
+          "time": "12:08–12:15",
+          "duration": 7,
+          "title": "緩和及收拾",
+          "detail": "低強度步行與輕柔活動；點算器材及人數，收取表格。",
+          "venue": "集合區"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "L1-1",
+      "session": "1",
+      "title": "拍面控制與準備姿勢",
+      "equipment": "2拍、2球；兩個互不重疊的原地操作位。",
+      "steps": [
+        "兩人各用拍面輕托／向上輕拍；球只到可控高度。",
+        "另外兩人做無拍準備姿勢及小步停穩；一人觀察拍面。",
+        "每60秒輪角色，五人輪過；最後1分鐘選一點再試。"
+      ],
+      "cues": [
+        "拍在身前",
+        "眼看球",
+        "小力、停穩"
+      ],
+      "observe": [
+        "球是否留在自己的操作區？",
+        "完成一次後能否回到準備姿勢？"
+      ],
+      "easier": "先用拍托球，或拍一下便接住。",
+      "harder": "正反拍面交替，仍保持低高度。",
+      "safety": "球離區立即停；不追入鄰站、不大幅揮拍。",
+      "lowEquipment": "1拍1球：每45秒換持拍者；其餘做姿勢鏡像／口述觀察。",
+      "ref": "S6；本卡為教學設計。"
+    },
+    {
+      "id": "L1-2",
+      "session": "1",
+      "title": "正手與反手落地擊球",
+      "equipment": "2拍、2球；一至兩條互不交叉的低速通道。",
+      "steps": [
+        "先一人低手送球、一人等落地後輕推向大目標；餵球者在標記位等待。",
+        "其他人分任觀察及無拍影子動作；空間足夠才開第二通道。",
+        "每60秒換角色；正手、反手都試，左撇子方向相反。"
+      ],
+      "cues": [
+        "小步到位",
+        "身前接球",
+        "短揮拍送向目標"
+      ],
+      "observe": [
+        "有等球落地嗎？",
+        "擊球後能否控制拍幅並回復準備？"
+      ],
+      "easier": "縮短距離／放大目標；同伴接住球後重來。",
+      "harder": "左右交替餵球，先移位停穩再打。",
+      "safety": "同向餵球；拾球前全線停，不向同伴頭部擊球。",
+      "lowEquipment": "1拍1球：一人擊球、一人餵球，其餘影子動作／觀察；45秒換人。",
+      "ref": "S6；本卡為教學設計。"
+    },
+    {
+      "id": "L1-3",
+      "session": "1",
+      "title": "落地發球與對角目標",
+      "equipment": "1–2拍、2球、平面標線；優先把球網放此站。",
+      "steps": [
+        "用標記指出底線、中線延長及對角發球區。",
+        "自然放球，反彈後擊出；腳不踩底線，至少一腳在正確發球區接地。",
+        "每人短組嘗試；觀察者逐次記落點與腳位，60秒換角色。"
+      ],
+      "cues": [
+        "自然放，不推擲",
+        "腳留線後",
+        "向對角大目標"
+      ],
+      "observe": [
+        "放球有沒有向上或向下拋擲？",
+        "落點是否避開非截擊區及其線？"
+      ],
+      "easier": "先練方向；縮距／無網時標明「教學改編」，不判正式發球。",
+      "harder": "回到標準距離，縮小界內目標；不以加速為目標。",
+      "safety": "目標區清空才發球；收球統一進行，不橫越鄰站。",
+      "lowEquipment": "1拍1球逐人短輪；其餘口述腳位、落點與觀察紀錄。",
+      "ref": "S2：7.A、7.B、7.D、7.E；S3。"
+    },
+    {
+      "id": "L1-4",
+      "session": "1",
+      "title": "短球 Dink 與輕送",
+      "equipment": "2拍、1–2球；有網用網，無網用地面網位及目標。",
+      "steps": [
+        "兩人近距離輕送落地球，目標在對面網前區。",
+        "一人觀察、兩人做無拍屈膝／回位；每60秒換角色。",
+        "有網才檢查越網高度；無網只練力度與方向。"
+      ],
+      "cues": [
+        "屈膝接近球",
+        "短揮拍",
+        "輕送後回位"
+      ],
+      "observe": [
+        "球是否先落地？",
+        "有沒有以小動作控制球，而非大力抽擊？"
+      ],
+      "easier": "落地後接住，再輕送；可用合適軟球。",
+      "harder": "連續合作4拍後換方向，次數只是練習挑戰。",
+      "safety": "不隔網大力近身擊球；沒有活動空間就改無拍。",
+      "lowEquipment": "1拍：一人輕擊、一人拋接，餘人觀察／鏡像。",
+      "ref": "S7；接住再送屬教學改編。"
+    },
+    {
+      "id": "L1-5",
+      "session": "1",
+      "title": "兩次落地與非截擊區判斷",
+      "equipment": "1–2拍、1球、地面小球場圖；也可完全無器材。",
+      "steps": [
+        "兩人慢速示範發球、回發；其他人依次說「接發先彈」「回發再彈」。",
+        "改用無球定格：站區內打落地球／線外截擊後踩線。",
+        "五人輪流判斷並講原因；每60秒換示範與觀察角色。"
+      ],
+      "cues": [
+        "兩邊各一次",
+        "可以入區，不能在區內截擊",
+        "截擊後也要控制身體"
+      ],
+      "observe": [
+        "有沒有把落地發球前的反彈誤算入兩次落地？",
+        "能否分清落地擊球與截擊？"
+      ],
+      "easier": "用手指在紙上移動球，逐步口述。",
+      "harder": "加入「球死後因動量踩線」或「擦網發球」。",
+      "safety": "定格示範不撲救、不故意跌入區；散球即停。",
+      "lowEquipment": "紙上棋子／徒手走位即可；不用球拍亦可完成判例。",
+      "ref": "S2：10.A、11.A、13.A；S3。"
+    },
+    {
+      "id": "L2-1",
+      "session": "2",
+      "title": "開局站位與第三拍",
+      "equipment": "2拍、1球、地面場圖；有網較佳。",
+      "steps": [
+        "兩人用低速發球與接發；另兩人作無拍搭檔，站在旁邊獨立影子區。",
+        "發球方先等回發落地；接發方回球後有時間才前移。",
+        "對手將擊球時停穩；每60秒輪角色，觀察者指出一次移動時機。"
+      ],
+      "cues": [
+        "發球隊先等落地",
+        "接發後看時間前移",
+        "對手擊球先停穩"
+      ],
+      "observe": [
+        "有否太早上前截擊回發？",
+        "能否說出何時移、何時停？"
+      ],
+      "easier": "先用無球慢走三拍程序。",
+      "harder": "加入深／短回發，由學生選擇安全第三拍。",
+      "safety": "先低速，不教急退救高球；不做盲目後退跑。",
+      "lowEquipment": "1拍或無拍：用口令及地面圖走位；擊球與無拍者分區。",
+      "ref": "S2：10.A；S8。站位為戰術建議。"
+    },
+    {
+      "id": "L2-2",
+      "session": "2",
+      "title": "中路分工與同步移動",
+      "equipment": "0–2拍、1球／指向卡；四個站位標記。",
+      "steps": [
+        "兩名搭檔在同側，以無球鏡像小步移動；一人指示來球方向。",
+        "中路球先喊「我接」或「你接」，另一人讓位並準備補位。",
+        "每60秒換角色；空間足夠才加入低速球。"
+      ],
+      "cues": [
+        "先說再接",
+        "移動仍留拍距",
+        "搭檔補空位"
+      ],
+      "observe": [
+        "是否兩人同時搶中路？",
+        "未接球者有否保持準備而非轉身離開？"
+      ],
+      "easier": "徒手走位，只選左右兩方向。",
+      "harder": "加入左右手持拍差異，由搭檔先約定中路分工。",
+      "safety": "不綁繩模擬連動，不貼身揮拍。",
+      "lowEquipment": "全站可徒手進行；不把「正手一定接中路」當硬性規則。",
+      "ref": "本教材戰術與溝通設計；並非站位球例。"
+    },
+    {
+      "id": "L2-3",
+      "session": "2",
+      "title": "短球選擇與控制",
+      "equipment": "2拍、1–2球、短區及深區目標。",
+      "steps": [
+        "兩人合作低速回合；先試落地短球，再選擇送向安全空位。",
+        "一人觀察球高及控制；另外兩人做無拍移位。",
+        "每60秒輪角色；能控制才加選點，不以大力得分。"
+      ],
+      "cues": [
+        "先穩定，再選點",
+        "留界內餘量",
+        "高球也先站穩"
+      ],
+      "observe": [
+        "選點前有沒有看對面空位？",
+        "打失後能否說出一個調整？"
+      ],
+      "easier": "拋接或一次擊球便接住。",
+      "harder": "在相同短揮拍下交替兩個目標。",
+      "safety": "近網禁止向人猛擊；沒有安全區便改紙上選點。",
+      "lowEquipment": "1拍配拋接；其他人做選點判斷及觀察。",
+      "ref": "S6、S7；選點活動為教學設計。"
+    },
+    {
+      "id": "L2-4",
+      "session": "2",
+      "title": "三個數字與發球輪替",
+      "equipment": "四名球員標記、比分紙；可不用拍球。",
+      "steps": [
+        "四人扮A甲A乙B甲B乙，一人報分；先擺0–0–2。",
+        "用「A贏、B贏、B贏、A贏、A贏」五張回合卡推演。",
+        "每60秒換報分／球員角色；說明發球員1/2不是固定人名。"
+      ],
+      "cues": [
+        "先己分、再彼分、再發球次序",
+        "只有發球隊贏才加分",
+        "交發後右區的人先發"
+      ],
+      "observe": [
+        "接發方贏有沒有錯加分？",
+        "換發球權後是否找當時右區的人？"
+      ],
+      "easier": "直接跟HTML計分器逐回合核對。",
+      "harder": "加入連勝、換第二發球員及比分奇偶，解釋位置。",
+      "safety": "全站先不用揮拍；標記不放在走道。",
+      "lowEquipment": "紙上畫四個圓或用橡皮擦代球員。",
+      "ref": "S2：4.A、5.B、6.B.2；S4。"
+    },
+    {
+      "id": "L2-5",
+      "session": "2",
+      "title": "一句回饋的小教練",
+      "equipment": "1–2拍、1球、任務卡；也可用無拍動作。",
+      "steps": [
+        "一人教、一人練、一人觀察，其餘做影子動作；選一個小目標。",
+        "先說安全，再示範一個重點；觀察後說「我見到…，下一次試…」。",
+        "每60秒換角色；最後1分鐘比較哪一句回饋最可操作。"
+      ],
+      "cues": [
+        "一次只改一點",
+        "說看見的動作",
+        "給對方再試機會"
+      ],
+      "observe": [
+        "有沒有先檢查空間？",
+        "回饋是否具體，練習者能否立即再試？"
+      ],
+      "easier": "用句式卡或先示範準備姿勢。",
+      "harder": "為同一活動各設一個簡化與進階版本。",
+      "safety": "學生教練只帶已由導師確認的活動；遇風險立即停並叫導師。",
+      "lowEquipment": "無拍指導站姿與小步停穩；仍可練完整教學循環。",
+      "ref": "S1學習成果(ii)(iii)(v)(vi)之教學對照。"
+    }
+  ],
+  "techniques": [
+    {
+      "title": "準備姿勢與握拍",
+      "cue": "拍在身前，膝微屈，小步到位。",
+      "steps": [
+        "以舒適握拍開始，拍面大致穩定，不握到僵硬。",
+        "雙腳自然分開，重心可移動；先看來球再調整。",
+        "每次擊球後回復準備。左／右手學生採鏡像示範。"
+      ],
+      "observe": "拍面是否可控、身體是否能停穩？",
+      "safety": "示範前清空揮拍範圍；避免長時間蹲得過低。"
+    },
+    {
+      "title": "正手與反手",
+      "cue": "小步、身前、短揮、回位。",
+      "steps": [
+        "先用落地球練方向，不要求大幅引拍。",
+        "正手與反手依持拍手而定；反手可用適合自己的單／雙手控制。",
+        "以大目標開始，能控制才加入移動及選點。"
+      ],
+      "observe": "是否看球到接觸、在可控位置擊球？",
+      "safety": "不向人頭部抽擊；相鄰通道不交叉。"
+    },
+    {
+      "title": "落地發球 Drop serve",
+      "cue": "自然放落，彈起再打，向對角。",
+      "steps": [
+        "從自然高度釋放，不向任何方向推擲或刻意加旋。",
+        "反彈後擊球；擊球時至少一腳接觸正確發球區，腳不踩底線或界內。",
+        "送到對角發球區，越過非截擊區及其線。落地發球不套用不落地發球的三項姿勢條件。"
+      ],
+      "observe": "釋放方式、腳位及落點分開觀察。",
+      "safety": "先確認對角區無拾球者；無網縮距只算方向練習。"
+    },
+    {
+      "title": "短球 Dink",
+      "cue": "屈膝、短揮、輕送。",
+      "steps": [
+        "以低速落地球起步，讓球輕越網後落在對面網前。",
+        "用小幅動作控制力度，保持球在身前。",
+        "能控制才加入左右目標與簡單選點。"
+      ],
+      "observe": "球是否可被同伴接續，動作有否過大？",
+      "safety": "近網不用大力；避免追球撞網。"
+    },
+    {
+      "title": "截擊 Volley（按掌握程度選用）",
+      "cue": "區外開始，拍在身前，擊後站穩。",
+      "steps": [
+        "先確認發球及回發都已落地。",
+        "在非截擊區外，用短動作回擊未落地球。",
+        "控制截擊後動量，不踩區或線；曾站區內者，兩腳先回到區外地面再截擊。"
+      ],
+      "observe": "能否同時注意球例、控制與身體平衡？",
+      "safety": "只用低速餵球；基本控制不足先延後此項。"
+    }
+  ],
+  "tactics": [
+    {
+      "title": "發球隊：為回發預留空間",
+      "cue": "先等回發落地，再決定前移。",
+      "explain": "兩名發球隊員在後方作準備是入門戰術建議；回發必須落地是球例。不要將戰術位置誤說成強制站位。"
+    },
+    {
+      "title": "接發隊：有時間才上前",
+      "cue": "回深一點，前移時看球。",
+      "explain": "接發者回球後可向網前移動；若來不及，先停穩處理下一球。搭檔與他協調，避免一前一後留下大空位。"
+    },
+    {
+      "title": "中路：先溝通再補位",
+      "cue": "「我接」；同伴準備補位。",
+      "explain": "事先約定中路分工，按左右手、距離與平衡調整；沒有「正手一定接所有中路球」的球例。"
+    },
+    {
+      "title": "控制優先於力量",
+      "cue": "把球送入安全空位。",
+      "explain": "先保留界內餘量，觀察對手位置再決定短球或較深回球。這是本教材的入門策略，不是唯一打法。"
+    }
+  ],
+  "scenarios": [
+    {
+      "q": "接發球者在球落地前直接把發球截擊回去，怎樣判？",
+      "options": [
+        "失誤：接發須先落地",
+        "合法：只要站在非截擊區外",
+        "重發：第一次不計"
+      ],
+      "answer": 0,
+      "explanation": "接發球必須先落地；回發到發球隊時也必須先落地。",
+      "ref": "2026規則10.A"
+    },
+    {
+      "q": "球員先站在非截擊區內，等球落地後再擊球，可以嗎？",
+      "options": [
+        "不可以，任何時間都不能入區",
+        "可以，區內可打落地球",
+        "只限接發球時可以"
+      ],
+      "answer": 1,
+      "explanation": "非截擊區限制截擊，不禁止進入或站立。之後如要截擊，兩腳須先在區外地面重新接地。",
+      "ref": "2026規則11.A"
+    },
+    {
+      "q": "球員線外截擊得分後，因同一次動量踩到非截擊區線，怎樣判？",
+      "options": [
+        "已得分便沒事",
+        "只要球已死就合法",
+        "仍是失誤"
+      ],
+      "answer": 2,
+      "explanation": "截擊後的動量限制仍適用；線也屬於非截擊區。",
+      "ref": "2026規則11.A.2"
+    },
+    {
+      "q": "發球落在對角非截擊區的線上，算界內發球嗎？",
+      "options": [
+        "算，所有線都算界內",
+        "不算，發球必須越過該區及其線",
+        "重發即可"
+      ],
+      "answer": 1,
+      "explanation": "發球壓非截擊區線是失誤；正確發球區的中線、邊線及底線則可壓。",
+      "ref": "2026規則7.E、8.B–C"
+    },
+    {
+      "q": "發球擦網後，落在正確對角發球區內，怎樣處理？",
+      "options": [
+        "繼續回合",
+        "必須重發",
+        "直接判發球方失誤"
+      ],
+      "answer": 0,
+      "explanation": "一般擦網發球仍可有效，前提是正確越網及落入合法發球區；人或拍碰網另有規則。",
+      "ref": "2026規則7.E、13.A"
+    },
+    {
+      "q": "A隊開局叫0–0–2，A輸了回合；下一次由B叫甚麼？",
+      "options": [
+        "1–0–1",
+        "0–0–2",
+        "0–0–1"
+      ],
+      "answer": 2,
+      "explanation": "傳統計分只讓發球隊贏回合加分。開局這次只有一名發球員；失去回合後換B右區的人當第一發球員。",
+      "ref": "2026規則4.A、5.B、6.B.2"
+    },
+    {
+      "q": "落地發球在發球者身旁先彈了一下，是否已完成「兩次落地」的一次？",
+      "options": [
+        "是，接發球便可截擊",
+        "不是，那是擊球前的反彈",
+        "是，但只限雙打"
+      ],
+      "answer": 1,
+      "explanation": "兩次落地是指發出之後接發一方及回發後發球一方各落地一次。",
+      "ref": "2026規則7.D、10.A"
+    },
+    {
+      "q": "兩名搭檔都跑向中路球。最適合的下一步是？",
+      "options": [
+        "兩人一起用力打",
+        "誰快就衝過去，不用說話",
+        "清楚叫「我接」，同伴讓位並準備補位"
+      ],
+      "answer": 2,
+      "explanation": "這是溝通與安全的教學選擇；實際分工要按距離、持拍手及平衡決定，並非固定球例。",
+      "ref": "本教材雙打溝通活動"
+    }
+  ],
+  "sources": [
+    {
+      "label": "S1｜教育局：2025–27／2027 HKDSE 課程文件",
+      "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/cross-kla-studies/applied-learning/course-information/2025-2027/42_Ex%20%26%20Fitness%20Coaching%2825-27%29_c.pdf",
+      "note": "2025年4月擬稿；第1頁學習成果、第2頁M6球類運動20小時、第4–5頁學與教及課程支柱。屆別須由導師核對。"
+    },
+    {
+      "label": "S2｜USA Pickleball：2026 Official Rulebook",
+      "url": "https://usapickleball.org/docs/rules/USAP-Official-Rulebook.pdf?court=2026",
+      "note": "正式球例基準；規則3、4–8、10–11、13、14。頁碼採印刷頁；並非教育局指定球例。"
+    },
+    {
+      "label": "S3｜USA Pickleball：基本球例摘要",
+      "url": "https://usapickleball.org/rules/summary/",
+      "note": "初學者參考；若摘要用詞與2026正式規則不同，以S2為準。"
+    },
+    {
+      "label": "S4｜USA Pickleball：傳統計分與雙打位置",
+      "url": "https://usapickleball.org/blog-category/pickleball-scoring-positioning-side-out-scoring/",
+      "note": "支援三個數字、首局例外及發球輪替；發球員1/2不是固定身份。"
+    },
+    {
+      "label": "S5｜USA Pickleball：場地資料",
+      "url": "https://usapickleball.org/construction/",
+      "note": "配合S2規則3區分界內球場及包含緩衝的整體活動面積。"
+    },
+    {
+      "label": "S6｜USA Pickleball：基本技術",
+      "url": "https://usapickleball.org/pickleball-skills/level-two/pickleball-fundamentals-every-player-should-master/",
+      "note": "準備姿勢、控制及移位；任務卡安排由本教材自訂。"
+    },
+    {
+      "label": "S7｜USA Pickleball：短球 Dink",
+      "url": "https://usapickleball.org/pickleball-skills/level-two/how-to-dink-and-why-its-important-for-your-success-in-pickleball/",
+      "note": "短球技術參考。"
+    },
+    {
+      "label": "S8｜USA Pickleball：接發球建議",
+      "url": "https://usapickleball.org/pickleball-skills/level-three/return-of-serve-tips/",
+      "note": "接發深度與前移策略；屬打法建議，不是強制站位球例。"
+    },
+    {
+      "label": "S9｜教育局：學校體育安全指引",
+      "url": "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/pe/references_resource/safety-guidelines/Safe_c.pdf",
+      "note": "網上版2026年4月更新；第一章基本措施、第六章球類和遊戲及天氣附錄。"
+    },
+    {
+      "label": "S10｜USA Pickleball：2027版本生效安排",
+      "url": "https://usapickleball.org/rules/revision-process/",
+      "note": "2027版本預定2027年1月1日生效；本教材日期為2026年12月。"
+    },
+    {
+      "label": "U1｜使用者提供的已核實日曆資料",
+      "url": "https://www.google.com/calendar/event?eid=NWxsbzFsNGEydXR0YXBiOWxidXFyNDgwMzAgZDk2ZDc4MDFlMTNlNzUxNDFkOTUzM2Y2OTU4MGFjNDk3NWMzZjU0NDRiN2FkZTNlMDI4ZWVmNTVhYWNlODU5YkBn",
+      "note": "12月3日09:00–11:45，RM402及5/F Playground；12月10日09:00–12:15，場地待確認。按使用者核實資料編排，未聲稱另行取得私有日曆事件內容。"
+    }
+  ],
+  "downloads": [
+    {
+      "title": "導師時間流程與實施指南",
+      "file": "TI27_M6_Instructor_Guide.pdf",
+      "description": "兩堂完整分鐘表、場地器材方案、輪替與課程來源對照。"
+    },
+    {
+      "title": "可列印分站任務卡",
+      "file": "TI27_M6_Station_Cards.pdf",
+      "description": "兩堂各五站、教練任務及輪替卡；A4每頁兩卡。"
+    },
+    {
+      "title": "同儕觀察及比賽紀錄",
+      "file": "TI27_M6_Peer_Observation.pdf",
+      "description": "技能、學生教練、雙打觀察及輪替比賽記錄；空白可重印。"
+    }
+  ],
+  "notes": [
+    "課堂以五組約五人運作。示範區、球路、揮拍範圍、活動緩衝及換站通道必須分開。",
+    "已編入第一堂10分鐘、第二堂兩次各10分鐘小休；補水與安全停球可隨時增加。",
+    "器材或空間不足便改低速／無拍／紙上判例；不把地面線、縮場或拋接稱為正式比賽。",
+    "導師口令「停」：全員停止擊球、拍向下、留在安全位置；確認後才統一拾球。",
+    "若5/F屬天台或露台，按校方已批准用途與監督規定使用；學生不離開導師監督到另一層。",
+    "課堂小型比賽的5分鐘限時、每分鐘換人及同分和局為教學改編；HTML正式計分示範則採11分、贏2分。",
+    "任何成功次數只是練習挑戰；同儕表可選「未觀察」，不把沒有機會當成不會。"
+  ],
+  "rules": [
+    {
+      "title": "球場與非截擊區",
+      "body": "界內球場20×44呎（約6.10×13.41米）；球網兩邊的非截擊區各7呎（約2.13米），線屬該區。網高邊線位置36吋、中央34吋。",
+      "ref": "S2規則3.A、3.B；S5"
+    },
+    {
+      "title": "界內不等於足夠活動空間",
+      "body": "正式規則的最小整體活動面積為30×60呎（約9.14×18.29米），包含場外空間。能畫下界內球場不代表可安全比賽。縮場只作已評估的教學練習。",
+      "ref": "S2規則3.A.3；S5"
+    },
+    {
+      "title": "發球的腳位及目標",
+      "body": "擊球時至少一腳接觸正確發球區；腳不接觸底線、界內，或邊線／中線延長線外地面。發到對角，避開非截擊區及其線。",
+      "ref": "S2規則7.A、7.E、8.B–C；S3"
+    },
+    {
+      "title": "兩種合法發球",
+      "body": "落地發球：自然釋放、不推擲，反彈後擊球。不落地發球：球拍清楚向上弧線，拍頭最高點不高於手腕關節最高點，球不高於腰。兩者均須守腳位與落點規則。",
+      "ref": "S2規則7.B–D；本課優先練落地發球。"
+    },
+    {
+      "title": "兩次落地",
+      "body": "接發球先落地；回發到發球隊也先落地。完成後才可在合法位置截擊。發球者擊球前的drop反彈不計在這兩次之內。",
+      "ref": "S2規則10.A；S3"
+    },
+    {
+      "title": "非截擊區的真正限制",
+      "body": "可以入區或站在區內打落地球。截擊須從區外開始，擊後動量也不可使人或相連物件觸區／線；曾觸區者，兩腳先回到區外地面才可截擊。",
+      "ref": "S2規則11.A；S3"
+    },
+    {
+      "title": "碰網與壓線",
+      "body": "球擦網後正確過網落界內可繼續，合法擦網發球亦同。活球時人、衣物或球拍碰網則失誤。一般回球壓界線算界內；發球壓非截擊區線例外。",
+      "ref": "S2規則7.E、8、13.A、13.G；S3"
+    },
+    {
+      "title": "本課主線：傳統發球得分",
+      "body": "只由發球隊贏回合加分，叫「己分、彼分、發球次序」。每局開局0–0–2，首次發球權只有一人；其後每次發球權兩人依序發球，第二人失去後交對方右區的人。通常11分、贏2分。",
+      "ref": "S2規則4、5.B、6.B.2；S4"
+    },
+    {
+      "title": "不同計分方式要分清",
+      "body": "2026球例另有暫行每球得分選項（14.A）；本課先固定用傳統計分。限時、換人、縮場及拋接支援是另行教學改編，不能當作完整正式賽制。",
+      "ref": "S2規則14.A；課堂改編由本教材制定。"
+    }
+  ],
+  "equipmentPlans": [
+    {
+      "name": "兩個安全完整球場",
+      "requirements": "至少10拍、10球、2網；另有三個互不干擾的旁站空間。",
+      "practice": "分站可分配每站2拍；有網的站優先檢查正式發球／越網，其餘做控制及走位。",
+      "match": "兩組進兩場（8拍），一組2拍低幅練習，兩組無拍走位／報分；五輪中每組兩次上場。"
+    },
+    {
+      "name": "一個安全完整球場",
+      "requirements": "建議10拍、10球、1網；另有可監督的旁站空間。",
+      "practice": "一網優先發球站，其餘站標示無網的技術限制。逐一試走、試揮確認通道。",
+      "match": "每輪一組上場（4拍）；餘6拍分三個旁站，第四旁站無拍。五輪每組一次上場；旁站持續練習。"
+    },
+    {
+      "name": "只有5拍、5球或沒有網",
+      "requirements": "五個安全操作位；若不足便只保留可安全運作的位。",
+      "practice": "每組1拍1球，45秒換持拍者；餵球、影子動作、教練及觀察同時進行。",
+      "match": "有合格球網／場地時，4拍集中唯一比賽場，餘1拍供一個旁站，另外三組無拍走位／報分。沒有安全比賽條件則改合作控球／判例小挑戰，清楚稱為教學替代。"
+    },
+    {
+      "name": "只得課室／地面不宜運動",
+      "requirements": "保留通道及座位；先由導師確認可用範圍。",
+      "practice": "HTML逐步判例、紙上走位、小教練口令及無拍動作；不在密集課室揮拍打硬球。",
+      "match": "改桌上回合判斷及報分挑戰；未能進行的實地技能留待合適場地重練，不當作已完成實作。"
+    }
+  ],
+  "coachCycle": [
+    {
+      "time": "0:00–0:30",
+      "task": "問候、檢查空間，說出一個目標。"
+    },
+    {
+      "time": "0:30–1:15",
+      "task": "示範一次正常／慢速動作，只給一至兩個提示。"
+    },
+    {
+      "time": "1:15–3:15",
+      "task": "兩人試做，教練觀察；需要時縮距、放大目標或改拋接。"
+    },
+    {
+      "time": "3:15–4:30",
+      "task": "說「我見到…，下次試…」，讓學生再試；問一個理解問題。"
+    },
+    {
+      "time": "4:30–5:00",
+      "task": "觀察者給一項證據，收好球、轉下一位教練。"
+    }
+  ],
+  "matchRounds": [
+    {
+      "time": "11:30–11:36",
+      "round": 1,
+      "oneCourt": "A",
+      "court1": "A",
+      "court2": "B",
+      "offTwo": "C、D、E"
+    },
+    {
+      "time": "11:36–11:42",
+      "round": 2,
+      "oneCourt": "B",
+      "court1": "C",
+      "court2": "D",
+      "offTwo": "E、A、B"
+    },
+    {
+      "time": "11:42–11:48",
+      "round": 3,
+      "oneCourt": "C",
+      "court1": "E",
+      "court2": "A",
+      "offTwo": "B、C、D"
+    },
+    {
+      "time": "11:48–11:54",
+      "round": 4,
+      "oneCourt": "D",
+      "court1": "B",
+      "court2": "C",
+      "offTwo": "D、E、A"
+    },
+    {
+      "time": "11:54–12:00",
+      "round": 5,
+      "oneCourt": "E",
+      "court1": "D",
+      "court2": "E",
+      "offTwo": "A、B、C"
+    }
+  ],
+  "matchRules": [
+    "這是五人組內輪替雙打，四人上場、一人裁判／觀察；不是五隊淘汰賽。",
+    "按位置設紅方兩席、藍方兩席。每60秒於死球時，依「紅甲→紅乙→藍甲→藍乙→觀察→紅甲」輪角色。",
+    "換入者承接該席的當前位置及發球次序；記錄位置隊伍比分，不把1/2發球次序當成永久人名。此換人安排屬教學改編。",
+    "每輪開始0–0–2，沿用傳統發球得分及兩次落地、非截擊區規則。",
+    "5分鐘到即停止；未完成的回合不計。當時高分方為該輪勝方，同分和局，不加時、不淘汰；下一分鐘換站。",
+    "裁判只在安全位置觀察；球入鄰場、學生不適或場地風險時，全組立即停球，由導師處理。"
+  ]
+}</script>
+<script id="scoring-core">
+function initialScore(){return{points:[0,0],serving:0,serverNumber:2,serverId:0,positions:[[0,1],[0,1]],winner:null,log:[]};}
+function callScore(s){return`${s.points[s.serving]}–${s.points[1-s.serving]}–${s.serverNumber}`;}
+function scoreRally(previous,winner){if(previous.winner!==null)return previous;const s=JSON.parse(JSON.stringify(previous));const team=t=>t===0?'A':'B';let message='';if(winner===s.serving){s.points[winner]++;s.positions[winner].reverse();message=`${team(winner)}隊得1分，兩人交換左右區；${team(winner)}${s.serverId+1}繼續發球。`;if(s.points[winner]>=11&&s.points[winner]-s.points[1-winner]>=2){s.winner=winner;message=`${team(winner)}隊以${s.points[winner]}比${s.points[1-winner]}獲勝（至少11分並領先2分）。`;}}else if(s.serverNumber===1){s.serverNumber=2;s.serverId=1-s.serverId;message=`${team(winner)}隊贏回合但不加分；${team(s.serving)}${s.serverId+1}接任第2發球員，左右區不變。`;}else{s.serving=1-s.serving;s.serverNumber=1;s.serverId=s.positions[s.serving][0];message=`${team(winner)}隊贏回合但不加分；發球權轉給${team(s.serving)}隊，由右區的${team(s.serving)}${s.serverId+1}作第1發球員。`;}s.log.unshift(`${team(winner)}隊贏回合 → ${callScore(s)}。${message}`);s.message=message;return s;}
+window.PickleballCore={initialScore,scoreRally,callScore};
+</script>
+<script>
+'use strict';
+const $=(id)=>document.getElementById(id);const esc=(v)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DATA={};try{DATA=JSON.parse($('lesson-data').textContent);}catch(e){console.warn('教材資料尚未注入',e.message);}
+const FALLBACK={meta:{title:'方潤華 TI27｜M6 匹克球實習',subtitle:'從基本球例與控球，走進雙打配合、學生教練及小型比賽。',checked:'2026-11-29',cohortNote:'課程屆別對照待確認。',authorNote:'課堂活動及形成性回饋設計；不代表官方評核。'},sessions:[{id:'1',title:'基本規則與擊球技術',date:'2026年12月3日',time:'09:00–11:45',venue:'RM 402 及 5/F Playground',minutes:165,goals:[],schedule:[]},{id:'2',title:'雙打戰術與學生教練',date:'2026年12月10日',time:'09:00–12:15',venue:'場地待確認',minutes:195,goals:[],schedule:[]}],stations:[],techniques:[],tactics:[],scenarios:[],sources:[],downloads:[],notes:[]};DATA={...FALLBACK,...DATA,meta:{...FALLBACK.meta,...DATA.meta}};
+let session='1',view='overview',animation='bounce',animStep=0,animInterval=null,tacticIndex=0,quizIndex=0,quizSelected=null,score=initialScore(),scoreHistory=[];
+const animDefault={bounce:[{title:'先發球，先等落地',copy:'發球方A把球發向對角接發區。B必須讓發球先落地，才可回擊。',key:'第一個落地在接發方；發球者擊球前的drop反彈不計在兩次落地內。'},{title:'接發方回擊',copy:'B讓發球落地後回擊。A仍須讓回球在己方落地，才可擊出第三拍。',key:'第二個落地：原發球方這邊。'},{title:'發球方打第三拍',copy:'A在球落地後擊出第三拍。這時兩邊各完成一次規定的落地。',key:'兩次落地不是同一邊連彈兩次。'},{title:'其後可截擊或等落地',copy:'雙方可選擇截擊或落地擊球；截擊仍須遵守非截擊區規則。',key:'能截擊，不等於任何位置都可截擊。'}],serve:[{title:'對角發球',copy:'擊球時至少一腳接觸正確發球區，腳不踩底線、界內或邊線／中線延長線外地面。球須落在對角接發區。',key:'發球區：底線後；落點：對角接發區。'},{title:'落在合法接發區',copy:'發球落在對角接發區內，或觸及其底線、邊線、中線，屬界內。',key:'發球碰底線、邊線或中線可合法。'},{title:'碰非截擊區線不行',copy:'發球落入非截擊區，或碰到非截擊區線，屬發球失誤。',key:'非截擊區線屬於非截擊區。'},{title:'觸網仍可繼續',copy:'發球觸網後仍落在正確接發區，繼續比賽；不因碰網而自動重發。',key:'看最後落點，不是只看有沒有碰網。'}],kitchen:[{title:'在區外準備截擊',copy:'截擊是球未落地前擊球。截擊須從區外開始；球員及其相連物件不可觸及非截擊區或其線。',key:'非截擊區包括其邊界線。'},{title:'擊球後要保持平衡',copy:'即使球已擊走，截擊動作的動量仍受限制。',key:'留意腳步及身體重心。'},{title:'動量帶入區內：失誤',copy:'截擊後因動量踏入非截擊區，即使球已成死球，仍屬失誤。',key:'球已結束，不會取消動量違例。'},{title:'落地球可進區回擊',copy:'球先落地，可以進入非截擊區回擊。下一次截擊前，雙腳須先重新完全接觸區外地面。',key:'可以進入；限制的是截擊及其動量。'}]};
+const animations=DATA.animations||animDefault;
+function prefGet(k){try{return localStorage.getItem('ti27-'+k)}catch{return null}}function prefSet(k,v){try{localStorage.setItem('ti27-'+k,v)}catch{}}
+let reduced=prefGet('motion')==='true'||(!prefGet('motion')&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);let theme=prefGet('theme')||'light';
+function applyPrefs(){document.body.dataset.theme=theme;document.body.dataset.reduced=String(reduced);$('theme-btn').textContent=theme==='dark'?'淺色主題':'深色主題';$('theme-btn').setAttribute('aria-pressed',String(theme==='dark'));$('motion-btn').setAttribute('aria-pressed',String(reduced));$('motion-btn').textContent=reduced?'動畫已減少':'減少動畫';}
+applyPrefs();const font=prefGet('font')||'1';$('font-size').value=['1','1.125','1.25','1.5'].includes(font)?font:'1';document.documentElement.style.setProperty('--scale',$('font-size').value);
+$('theme-btn').onclick=()=>{theme=theme==='light'?'dark':'light';prefSet('theme',theme);applyPrefs()};$('motion-btn').onclick=()=>{reduced=!reduced;prefSet('motion',String(reduced));applyPrefs();stopAnim();renderAnim()};$('font-size').onchange=e=>{document.documentElement.style.setProperty('--scale',e.target.value);prefSet('font',e.target.value)};$('fullscreen-btn').onclick=async()=>{try{if(!document.fullscreenElement){if(!document.documentElement.requestFullscreen){toast('此瀏覽器未支援全螢幕；可使用瀏覽器選單放大。');return}await document.documentElement.requestFullscreen()}else await document.exitFullscreen()}catch{toast('瀏覽器未允許全螢幕，可改用文字大小設定。')}};document.addEventListener('fullscreenchange',()=>{$('fullscreen-btn').textContent=document.fullscreenElement?'退出全螢幕':'全螢幕'});
+let toastTimeout;function toast(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(toastTimeout);toastTimeout=setTimeout(()=>$('toast').hidden=true,4500)}
+function showView(id,focus=false){view=id;document.querySelectorAll('.view').forEach(el=>el.hidden=el.id!=='view-'+id);document.querySelectorAll('[data-view]').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.view===id));b.tabIndex=b.dataset.view===id?0:-1});if(id!=='rules')stopAnim();if(focus)$('main').focus({preventScroll:true});$('main').scrollIntoView({block:'start',behavior:reduced?'auto':'smooth'});}
+document.querySelectorAll('[data-view]').forEach(b=>{b.id='tab-'+b.dataset.view;b.setAttribute('aria-controls','view-'+b.dataset.view);b.tabIndex=b.dataset.view===view?0:-1;const panel=$('view-'+b.dataset.view);panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',b.id);b.onclick=()=>showView(b.dataset.view)});
+document.querySelector('.nav').addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key))return;const btns=[...document.querySelectorAll('[data-view]')],i=btns.indexOf(document.activeElement);if(i<0)return;e.preventDefault();const ni=e.key==='Home'?0:e.key==='End'?btns.length-1:(i+(e.key==='ArrowRight'?1:-1)+btns.length)%btns.length;btns[ni].focus();showView(btns[ni].dataset.view)});
+function setSession(id){session=id;document.querySelectorAll('[data-session]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.session===id)));renderOverview();renderStations();renderRotation();}
+document.querySelectorAll('[data-session]').forEach(b=>b.onclick=()=>setSession(b.dataset.session));
+function currentSession(){return DATA.sessions.find(s=>String(s.id)===session)||DATA.sessions[0]};
+function renderOverview(){const s=currentSession();$('session-overview').innerHTML=`<div class="session-layout"><div class="card session-info"><span class="label">第${session==='1'?'一':'二'}堂</span><h2>${esc(s.title)}</h2><div class="meta-grid"><div><span class="label">日期</span><strong>${esc(s.date)}</strong></div><div><span class="label">時段</span><strong>${esc(s.time)}</strong></div><div><span class="label">合計</span><strong>${esc(s.minutes)}分鐘</strong></div></div><div class="callout ${session==='2'?'warning':''}"><strong>${esc(s.venue)}</strong></div><h3 style="margin-top:22px">本堂學習方向</h3><ul class="goal-list">${(s.goals||[]).map(g=>`<li>${esc(g)}</li>`).join('')}</ul><p class="small muted" style="margin-top:18px;margin-bottom:0">是否需要重練、縮短距離或提高難度，依當堂觀察調整。</p></div><div class="card timeline"><span class="label">導師時間流程 · 含小休及轉場</span>${(s.schedule||[]).map(r=>`<div class="timeline-row"><div class="timeline-time">${esc(r.time)}</div><div><h4>${esc(r.title)}</h4><p>${esc(r.detail)}</p>${r.venue?`<span class="room">${esc(r.venue)}</span>`:''}</div><span class="duration">${esc(r.duration)}分</span></div>`).join('')}</div></div>`;}
+let courtSerial=0;function courtBase(extra='',label='匹克球場地俯視示意'){const marker='court-arrow-'+(++courtSerial);return`<svg viewBox="0 0 840 470" role="img" aria-label="${esc(label)}"><defs><marker id="${marker}" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#daf46b"/></marker></defs><rect x="100" y="90" width="640" height="290" fill="#23583f"/><rect x="318" y="90" width="204" height="290" fill="#76a27544"/><path class="court-line" d="M100 90H740V380H100ZM318 90V380M522 90V380M100 235H318M522 235H740"/><path d="M420 75V395" stroke="#f2f4db" stroke-width="5"/><path d="M414 75V395M426 75V395" stroke="#bcd4b7" stroke-width="1"/><text x="420" y="52" text-anchor="middle" class="court-label">球網</text><text x="370" y="425" text-anchor="middle" class="court-small">非截擊區</text><text x="475" y="425" text-anchor="middle" class="court-small">非截擊區</text><text x="190" y="425" text-anchor="middle" class="court-small">A隊</text><text x="650" y="425" text-anchor="middle" class="court-small">B隊</text>${extra.replaceAll('url(#arrowhead)','url(#'+marker+')')}</svg>`}
+function player(x,y,label,serve=false,color='#f2f5e5'){return`${serve?`<circle cx="${x}" cy="${y}" r="26" fill="none" stroke="#daf46b" stroke-width="4"/>`:''}<circle cx="${x}" cy="${y}" r="19" fill="${color}"/><text x="${x}" y="${y}" class="player-label">${esc(label)}</text>`}
+function ballPath(path,endX,endY){return`<path class="path" d="${path}" marker-end="url(#arrowhead)"/>${!reduced?`<circle r="8" class="ball"><animateMotion dur="1.2s" path="${path}" fill="freeze"/></circle>`:`<circle class="ball" cx="${endX}" cy="${endY}" r="8"/>`}`}
+function ring(x,y,label){return`<circle cx="${x}" cy="${y}" r="23" fill="#daf46b1a" stroke="#daf46b" stroke-width="2"/><text x="${x}" y="${y-34}" fill="#e4f8a2" font-size="17" font-weight="700" text-anchor="middle">${esc(label)}</text>`}
+function renderAnim(){const steps=animations[animation]||animDefault[animation];animStep=Math.min(animStep,steps.length-1);const d=steps[animStep];$('anim-title').textContent=d.title;$('anim-copy').textContent=d.copy;$('anim-key').textContent=d.key||'';$('anim-step').textContent=`步驟 ${animStep+1} / ${steps.length}`;$('anim-progress').innerHTML=steps.map((_,i)=>`<span class="step-dot ${i<=animStep?'current':''}"></span>`).join('');$('anim-back').disabled=animStep===0;$('anim-next').disabled=animStep===steps.length-1;$('anim-play').textContent=animInterval?'暫停':'播放';if(d.source)$('anim-source').textContent=d.source;let g='';if(animation==='bounce'){g=player(80,305,'A',animStep===0)+player(697,150,'B');if(animStep===0)g+=ballPath('M80 305Q420 10 640 155',640,155)+ring(640,155,'落地①');if(animStep===1)g+=ballPath('M665 155Q430 450 200 305',200,305)+ring(200,305,'落地②');if(animStep===2)g+=ballPath('M200 305Q410 90 600 305',600,305)+`<text x="250" y="180" class="court-label">第三拍：先落地，再回擊</text>`;if(animStep===3)g+=player(300,165,'A')+player(542,305,'B')+ballPath('M300 165Q420 200 542 305',542,305)+`<text x="210" y="45" fill="#e4f8a2" font-size="18">已完成雙方各一次落地</text>`;}else if(animation==='serve'){g=player(80,305,'A',true)+player(697,150,'B');g+=`<rect class="target" x="526" y="94" width="210" height="137" rx="5"/>`;if(animStep===0)g+=ballPath('M80 305Q420 25 650 160',650,160);if(animStep===1)g+=ballPath('M80 305Q420 25 640 160',640,160)+ring(640,160,'合法落點');if(animStep===2)g+=ballPath('M80 305Q370 30 522 165',522,165)+`<circle cx="522" cy="165" r="22" fill="#efad8a33" stroke="#fcb597" stroke-width="3"/><path d="M510 153L534 177M534 153L510 177" stroke="#fcb597" stroke-width="4"/><text x="550" y="125" fill="#fcb597" font-size="17">碰非截擊區線：失誤</text>`;if(animStep===3)g+=ballPath('M80 305Q310 150 420 220Q530 100 640 160',640,160)+ring(420,220,'觸網')+ring(640,160,'仍在正確區');}else{const ax=animStep===2?355:animStep===3?360:294;g=player(ax,300,'A',false,animStep===2?'#fcb597':'#f2f5e5')+player(650,165,'B');if(animStep<=1)g+=ballPath('M294 300Q450 130 640 165',640,165)+`<text x="195" y="190" fill="#e4f8a2" font-size="17">區外截擊</text>`;if(animStep===2)g+=`<path d="M294 300H350" stroke="#fcb597" stroke-width="4" stroke-dasharray="6 5"/><text x="195" y="190" fill="#fcb597" font-size="18">截擊動量帶入區內</text><path d="M340 253L365 278M365 253L340 278" stroke="#fcb597" stroke-width="4"/>`;if(animStep===3)g+=ballPath('M650 165Q440 130 365 260',365,260)+ring(365,260,'先落地')+`<text x="200" y="165" fill="#e4f8a2" font-size="17">可進區擊落地球</text>`;}$('rule-court').innerHTML=courtBase(g,d.title);}
+function stopAnim(){if(animInterval){clearInterval(animInterval);animInterval=null}if($('anim-play'))$('anim-play').textContent='播放'}function playAnim(){stopAnim();const steps=animations[animation]||animDefault[animation];if(animStep>=steps.length-1)animStep=0;renderAnim();animInterval=setInterval(()=>{if(animStep<steps.length-1){animStep++;renderAnim()}else stopAnim()},3600);$('anim-play').textContent='暫停'}
+document.querySelectorAll('[data-animation]').forEach(b=>b.onclick=()=>{animation=b.dataset.animation;animStep=0;stopAnim();document.querySelectorAll('[data-animation]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderAnim()});$('anim-next').onclick=()=>{stopAnim();animStep++;renderAnim()};$('anim-back').onclick=()=>{stopAnim();animStep=Math.max(0,animStep-1);renderAnim()};$('anim-play').onclick=()=>animInterval?stopAnim():playAnim();$('anim-reset').onclick=()=>{animStep=0;playAnim()};
+const summary=DATA.ruleSummary||(DATA.rules?.map(r=>({title:r.title,text:r.body,ref:r.ref})))||[{title:'6.10 × 13.41 m',text:'正式場線約20 × 44呎；非截擊區從球網兩側各延伸7呎（2.13m）。球場線內尺寸不包含四周緩衝空間。'},{title:'一邊一次落地',text:'接發方先讓發球落地，發球方再讓回球落地；之後才能按情境選擇截擊。'},{title:'區內可打落地球',text:'非截擊區限制的是截擊及其動量。發球落在該區或其線上則失誤。'},{title:'一回合一個發球',text:'發球失誤就輸該回合。傳統雙打的發球員「1、2」是球員次序，不是兩次試發。'},{title:'11分，領先2分',text:'這是本教材正式傳統計分器採用的局制；課堂限時短局另列為教學改編。'},{title:'先安全，再追球',text:'散球、濕滑或碰撞風險出現時停球；不追出安全範圍，不進入其他組的揮拍區。'}];$('rule-summary').innerHTML=summary.map(s=>`<div class="card"><h3>${esc(s.title)}</h3><p style="margin:0">${esc(s.text)}</p>${s.ref?`<p class="small muted" style="margin:10px 0 0">${esc(s.ref)}</p>`:''}</div>`).join('');
+function renderTechniques(){$('techniques').innerHTML=DATA.techniques.map(t=>`<article class="card tech-card"><h3>${esc(t.title)}</h3><div class="cue">${esc(t.cue)}</div><ol>${(t.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${t.observe?`<p class="small"><strong>觀察：</strong>${esc(t.observe)}</p>`:''}${t.safety?`<p class="safety"><strong>安全：</strong>${esc(t.safety)}</p>`:''}</article>`).join('');$('tactic-buttons').innerHTML=DATA.tactics.map((t,i)=>`<button data-tactic="${i}" aria-pressed="${i===tacticIndex}">${esc(t.title)}</button>`).join('');document.querySelectorAll('[data-tactic]').forEach(b=>b.onclick=()=>{tacticIndex=Number(b.dataset.tactic);renderTactic()});renderTactic()}
+function renderTactic(){const t=DATA.tactics[tacticIndex]||{title:'雙打配合',cue:'先觀察，與同伴一起移動。',explain:'依來球和同伴站位調整。'};document.querySelectorAll('[data-tactic]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.tactic)===tacticIndex)));$('tactic-copy').innerHTML=`<span class="label">戰術提示 · 課堂教學選擇</span><h3>${esc(t.title)}</h3><div class="callout"><strong>${esc(t.cue)}</strong></div><p style="margin-top:18px">${esc(t.explain)}</p>${t.practice?`<p class="small muted">${esc(t.practice)}</p>`:''}`;let g='';if(tacticIndex===0){g=player(75,300,'A1')+player(75,165,'A2')+player(680,150,'B1')+player(545,305,'B2');g+=ballPath('M680 150Q410 10 180 300',180,300)+ring(180,300,'回發先落地')+`<text x="180" y="45" class="court-label">發球隊先留後方，預留落地空間</text>`;}else if(tacticIndex===1){g=player(75,300,'A1')+player(75,165,'A2')+player(685,150,'B1')+player(545,305,'B2');g+=ballPath('M680 150Q410 10 180 300',180,300)+`<path d="M675 180Q610 190 545 170" fill="none" stroke="#daf46b" stroke-width="4" marker-end="url(#arrowhead)"/><text x="620" y="270" class="court-label">有時間才上前</text>`;}else if(tacticIndex===2){g=player(290,165,'A1')+player(290,305,'A2')+player(545,150,'B1')+player(545,305,'B2');g+=ballPath('M545 305Q420 150 290 235',290,235)+`<text x="215" y="150" fill="#daf46b" font-size="19" font-weight="700">我接</text><path d="M290 185L300 216" stroke="#daf46b" stroke-width="3" marker-end="url(#arrowhead)"/><text x="180" y="45" class="court-label">先約定中路分工，同伴準備補位</text>`;}else{g=player(170,300,'A1')+player(175,165,'A2')+player(545,150,'B1')+player(645,305,'B2');g+=ballPath('M170 300Q375 90 470 285',470,285)+ring(470,285,'短球空位')+`<circle class="target" cx="675" cy="150" r="29"/><text x="670" y="202" class="court-small" text-anchor="middle">較深目標</text><text x="180" y="45" class="court-label">先選能控制的一球，保留界內餘量</text>`;}$('tactic-court').innerHTML=courtBase(g,t.title);}
+
+function stationsFor(s=session){return DATA.stations.filter(x=>String(x.session)===String(s)).slice(0,5)}
+function renderStations(){$('station-cards').innerHTML=stationsFor().map((s,i)=>`<article class="card station-card"><div class="station-id">第${session}堂 · ${i+1}站</div><h3>${esc(s.title)}</h3><span class="chip">${esc(s.equipment||'按場地調整器材')}</span><ol>${(s.steps||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>${s.cues?.length?`<div class="callout"><strong>${s.cues.map(esc).join(' · ')}</strong></div>`:''}${s.observe?.length?`<p class="small" style="margin-top:13px"><strong>觀察：</strong>${s.observe.map(esc).join('；')}</p>`:''}<details><summary>調整難度與器材</summary>${s.easier?`<p><strong>簡化：</strong>${esc(s.easier)}</p>`:''}${s.harder?`<p><strong>加深：</strong>${esc(s.harder)}</p>`:''}${s.lowEquipment?`<p><strong>器材不足：</strong>${esc(s.lowEquipment)}</p>`:''}</details><p class="safety"><strong>安全：</strong>${esc(s.safety||'只在導師確認的安全區域練習；停球後才收球。')}</p></article>`).join('')}
+let timer={round:1,phase:'work',work:6,rest:1,remaining:360000,duration:360000,deadline:null,running:false,expired:false,done:false,mode:'station'};
+function readTimerSettings(){const work=Math.min(30,Math.max(1,Number($('work-minutes').value)||6));const rest=Math.min(10,Math.max(0,Number($('rest-minutes').value)||0));$('work-minutes').value=work;$('rest-minutes').value=rest;return{work,rest}}
+function resetTimer(){const s=readTimerSettings();timer={...timer,...s,round:1,phase:'work',remaining:s.work*60000,duration:s.work*60000,deadline:null,running:false,expired:false,done:false};updateTimer();renderRotation()}
+function timerPreset(mode){timer.mode=mode;$('work-minutes').value=mode==='coach'?5:6;$('rest-minutes').value=mode==='coach'?0:1;$('preset-station').setAttribute('aria-pressed',String(mode==='station'));$('preset-coach').setAttribute('aria-pressed',String(mode==='coach'));resetTimer()}
+function timerStart(){timer.running=true;timer.expired=false;timer.deadline=Date.now()+timer.remaining;updateTimer()}
+function timerMain(){if(timer.done){resetTimer();return}if(timer.running){timer.remaining=Math.max(0,timer.deadline-Date.now());timer.running=false;timer.deadline=null;updateTimer();return}if(timer.expired){if(timer.phase==='work'&&timer.rest>0){timer.phase='rest';timer.remaining=timer.rest*60000;timer.duration=timer.remaining}else if(timer.round<5){timer.round++;timer.phase='work';timer.remaining=timer.work*60000;timer.duration=timer.remaining;renderRotation()}else{timer.done=true;timer.running=false;updateTimer();return}}timerStart()}
+function updateTimer(){const n=Math.max(0,Math.ceil(timer.remaining/1000));$('timer-number').textContent=`${String(Math.floor(n/60)).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`;$('timer-round').textContent=`第 ${timer.round} / 5 ${timer.mode==='coach'?'位教練':'輪'}`;$('timer-phase').textContent=timer.done?'本次計時結束':timer.phase==='work'?(timer.mode==='coach'?'學生教練指導時間':timer.mode==='match'?'輪替賽對打時間':'練習時間'):(timer.round===5?'收整與回集合時間':'換站時間');let state='準備好後，按開始',label='開始';if(timer.running){state=timer.phase==='work'?(timer.mode==='match'?`第${Math.min(5,Math.floor((timer.duration-timer.remaining)/60000)+1)}分鐘 · 死球時按次序換角色`:'計時中 · 依現場表現調整'):'換站中 · 停球後依次移動';label='暫停'}else if(timer.done){state='五輪計時結束，請確認各組情況';label='重新開始'}else if(timer.expired){if(timer.phase==='work'&&timer.rest>0){state='練習時間到，請確認停球';label=timer.round===5?'開始收整':'開始換站'}else if(timer.round<5){state=timer.mode==='coach'?'本位教練時間到，請交接':'換站時間到，請確認各組就位';label=timer.mode==='coach'?'下一位開始':'下一輪開始'}else{state='本次時間到，請確認活動結束';label='結束本次計時'}}else if(timer.remaining<timer.duration){state='已暫停';label='繼續'}$('timer-state').textContent=state;$('timer-main').textContent=label;$('timer-bar').style.width=`${Math.max(0,Math.min(100,timer.remaining/timer.duration*100))}%`;$('work-minutes').disabled=timer.running||timer.mode==='match';$('rest-minutes').disabled=timer.running||timer.mode==='match';const total=5*(timer.work+timer.rest);$('timer-note').textContent=timer.mode==='match'?'輪替賽固定每輪5分鐘＋1分鐘換站；每60秒於死球時換角色，實際角色及比分由觀察員記錄。':timer.mode==='coach'?`建議每組5人輪流指導，每位${timer.work}分鐘；只提示時間，不記錄學生已完成或達標。`:`建議5輪 ×（${timer.work}分鐘練習＋${timer.rest}分鐘換站）＝${total}分鐘；手動確認所用的額外時間由導師調整。`;}
+function timerTick(){if(!timer.running)return;timer.remaining=Math.max(0,timer.deadline-Date.now());if(timer.remaining<=0){timer.running=false;timer.expired=true;timer.deadline=null;toast(timer.phase==='work'?'練習時間到，請確認停球及交接。':'換站時間到，請確認下一輪安排。');if(timer.round===5&&(timer.phase==='rest'||timer.rest===0))timer.done=true}updateTimer()}
+setInterval(timerTick,250);document.addEventListener('visibilitychange',()=>{if(!document.hidden)timerTick()});$('timer-main').onclick=timerMain;$('timer-reset').onclick=resetTimer;$('work-minutes').onchange=resetTimer;$('rest-minutes').onchange=resetTimer;$('preset-station').onclick=()=>timerPreset('station');$('preset-coach').onclick=()=>timerPreset('coach');
+function renderRotation(){const stations=stationsFor();if(timer.mode==='match'){const r=(DATA.matchRounds||[])[timer.round-1];$('rotation-title').textContent=`第${timer.round}輪小賽 · ${matchCourts}場`;$('rotation-body').innerHTML=['A','B','C','D','E'].map(g=>{let task='旁站：控球／走位／報分',on=false;if(r){if(matchCourts===1&&r.oneCourt===g){task='球場：組內雙打';on=true}if(matchCourts===2&&r.court1===g){task='球場1：組內雙打';on=true}if(matchCourts===2&&r.court2===g){task='球場2：組內雙打';on=true}}return`<tr><td><span class="group-chip">${g}</span></td><td>${task}</td><td>${on?'每60秒死球時換角色':'依旁站任務參與'}</td></tr>`}).join('');$('rotation-explainer').textContent='依「輪替小賽」所選球場數顯示安排；這裡只顯示建議位置，並非已完成紀錄。';return}$('rotation-title').textContent=timer.mode==='coach'?`第${timer.round}位學生教練`:`第${timer.round}輪分配`;$('rotation-body').innerHTML=['A','B','C','D','E'].map((g,i)=>{const stationIndex=(i+timer.round-1)%5,s=stations[stationIndex];return`<tr><td><span class="group-chip">${g}</span></td><td>${timer.mode==='coach'?`組內第${timer.round}位指導`:`${stationIndex+1}站 · ${esc(s?.title||'任務卡')}`}</td><td>${timer.mode==='coach'?'其餘4人參與／觀察':(timer.round===5?'其後：回集合':`下一輪：${(stationIndex+1)%5+1}站`)}</td></tr>`}).join('');$('rotation-explainer').textContent=timer.mode==='coach'?'五組同時進行；每組每輪換一位教練。其餘組員按任務分配練習及觀察角色。':'順序：1→2→3→4→5→1。第一輪A組由1站開始，B組由2站開始，如此類推。'}
+
+function renderScore(){const team=score.serving===0?'A':'B';$('score-call').textContent=callScore(score);$('score-serving').textContent=score.winner===null?`${team}隊發球 · ${team}${score.serverId+1} · 第${score.serverNumber}發球員`:`${score.winner===0?'A':'B'}隊獲勝`;$('score-a').textContent=`A隊 ${score.points[0]}`;$('score-b').textContent=`B隊 ${score.points[1]}`;$('score-feedback').textContent=score.message||'A1在A隊右區開始。開局只有一次發球權，所以第三個數字報「2」。';$('score-undo').disabled=scoreHistory.length===0;$('win-a').disabled=score.winner!==null;$('win-b').disabled=score.winner!==null;$('score-log').innerHTML=score.log.slice(0,8).map(x=>`<li>${esc(x)}</li>`).join('');let g='';for(let t=0;t<2;t++){for(let side=0;side<2;side++){const id=score.positions[t][side],isServer=score.winner===null&&score.serving===t&&score.serverId===id;const x=isServer?(t===0?70:770):(t===0?205:635),y=t===0?(side===0?305:165):(side===0?165:305);g+=player(x,y,(t===0?'A':'B')+(id+1),isServer);}}g+=`<text x="205" y="350" class="court-small" text-anchor="middle">A右區</text><text x="205" y="130" class="court-small" text-anchor="middle">A左區</text><text x="635" y="130" class="court-small" text-anchor="middle">B右區</text><text x="635" y="350" class="court-small" text-anchor="middle">B左區</text>`;$('score-court').innerHTML=courtBase(g,'雙打球員左右區與發球員');}
+function applyRally(w){if(score.winner!==null)return;scoreHistory.push(JSON.parse(JSON.stringify(score)));score=scoreRally(score,w);renderScore()};$('win-a').onclick=()=>applyRally(0);$('win-b').onclick=()=>applyRally(1);$('score-undo').onclick=()=>{if(scoreHistory.length){score=scoreHistory.pop();renderScore()}};$('score-reset').onclick=()=>{score=initialScore();scoreHistory=[];renderScore()};
+function renderQuiz(){const q=DATA.scenarios[quizIndex];if(!q){$('quiz-question').textContent='情境教材資料待載入。';$('quiz-choices').innerHTML='';return}$('quiz-index').textContent=`情境 ${quizIndex+1} / ${DATA.scenarios.length}`;$('quiz-question').textContent=q.q;$('quiz-choices').innerHTML=q.options.map((o,i)=>`<button class="choice${quizSelected!==null?(i===q.answer?' correct':i===quizSelected?' incorrect':''):''}" data-choice="${i}" ${quizSelected!==null?'disabled':''}><span class="choice-letter">${String.fromCharCode(65+i)}</span><span>${esc(o)}</span></button>`).join('');document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{quizSelected=Number(b.dataset.choice);renderQuiz()});$('quiz-feedback').hidden=quizSelected===null;if(quizSelected!==null){const correct=quizSelected===q.answer;$('quiz-feedback').dataset.result=correct?'correct':'incorrect';$('quiz-feedback').innerHTML=`<h4>${correct?'判斷正確':'再看關鍵條件'}</h4><p>${esc(q.explanation)}</p>${q.ref?`<p class="small muted" style="margin-top:9px">${esc(q.ref)}</p>`:''}`}$('quiz-prev').disabled=quizIndex===0;$('quiz-next').disabled=quizIndex===DATA.scenarios.length-1;}
+$('quiz-prev').onclick=()=>{quizIndex=Math.max(0,quizIndex-1);quizSelected=null;renderQuiz()};$('quiz-next').onclick=()=>{quizIndex=Math.min(DATA.scenarios.length-1,quizIndex+1);quizSelected=null;renderQuiz()};$('quiz-retry').onclick=()=>{quizSelected=null;renderQuiz()};$('coach-timer-link').onclick=()=>{setSession('2');timerPreset('coach');renderRotation();showView('stations',true)};
+function safeURL(value){try{const u=new URL(value,location.href);return['https:','http:','file:'].includes(u.protocol)?value:'#'}catch{return'#'}}
+$('hero-subtitle').textContent=DATA.meta.subtitle;document.title=DATA.meta.title;$('cohort-note').textContent=DATA.meta.cohortNote;$('author-note').textContent=DATA.meta.authorNote;$('source-checked').textContent=`資料查核日期：${DATA.meta.checked}。${DATA.meta.ruleBasis||'球例依據 USA Pickleball 2026；本教材以簡述與自製圖示呈現。'}`;$('resource-notes').innerHTML=DATA.notes.map(x=>`<li>${esc(x)}</li>`).join('');$('sources').innerHTML=DATA.sources.map(s=>`<li><a href="${esc(safeURL(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a><p>${esc(s.note||'')}</p></li>`).join('');$('downloads').innerHTML=DATA.downloads.map(d=>`<a class="download-item" href="${esc(safeURL(d.file))}" download><strong>${esc(d.title)}</strong><span>${esc(d.description||'')}</span></a>`).join('')||'<p class="muted">可使用下方列印按鈕，直接列印內建任務卡及觀察表。</p>';
+$('equipment-plans').innerHTML=(DATA.equipmentPlans||[]).map(p=>`<article class="card"><h3>${esc(p.name)}</h3><p class="small"><strong>需要：</strong>${esc(p.requirements)}</p><p class="small"><strong>分站：</strong>${esc(p.practice)}</p><p class="small muted" style="margin-bottom:0"><strong>小賽：</strong>${esc(p.match)}</p></article>`).join('');
+if(DATA.coachCycle?.length)$('coach-cycle').innerHTML=DATA.coachCycle.map((s,i)=>`<div class="coach-step"><b>${i+1}</b><p>${esc(s.task)}<br><span>${esc(s.time)}</span></p></div>`).join('');
+let matchCourts=2;function renderMatch(){$('match-court-note').textContent=matchCourts===2?'每輪兩組上場，三組旁站；五輪中每組兩次上場。旁站做控球、無拍走位及報分。':'每輪一組上場，四組旁站；五輪中每組一次上場。實際上場時間較少，旁站保持有效練習。';$('match-table').innerHTML=`<thead><tr><th scope="col">輪／時段</th><th scope="col">${matchCourts===2?'球場1':'上場組'}</th>${matchCourts===2?'<th scope="col">球場2</th>':''}<th scope="col">旁站組</th></tr></thead><tbody>${(DATA.matchRounds||[]).map(r=>`<tr><td>${r.round} · ${esc(r.time)}</td><td>${esc(matchCourts===2?r.court1:r.oneCourt)}</td>${matchCourts===2?`<td>${esc(r.court2)}</td>`:''}<td>${esc(matchCourts===2?r.offTwo:['A','B','C','D','E'].filter(x=>x!==r.oneCourt).join('、'))}</td></tr>`).join('')}</tbody>`;document.querySelectorAll('[data-match-courts]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.matchCourts)===matchCourts)))}
+document.querySelectorAll('[data-match-courts]').forEach(b=>b.onclick=()=>{matchCourts=Number(b.dataset.matchCourts);renderMatch();if(timer.mode==='match')renderRotation()});$('match-rules').innerHTML=(DATA.matchRules||[]).map(r=>`<li>${esc(r)}</li>`).join('');$('match-timer-link').onclick=()=>{setSession('2');timer.mode='match';$('work-minutes').value=5;$('rest-minutes').value=1;$('preset-station').setAttribute('aria-pressed','false');$('preset-coach').setAttribute('aria-pressed','false');resetTimer();showView('stations',true);toast('已設定5＋1分鐘輪替賽；分配表已切換為小賽組別。')};$('match-score-link').onclick=()=>showView('scoring',true);renderMatch();
+function printHeader(title,sub){return`<div class="print-header"><h1>${esc(title)}</h1><p>方潤華 TI27 · M6匹克球實習 · ${esc(sub)}</p></div>`}
+function makePrintCards(sessions){let pages=[];for(const sid of sessions){const cards=stationsFor(sid);cards.forEach((s,i)=>{pages.push(`<section class="print-page">${printHeader(`第${sid}堂｜${i+1}站 ${s.title}`,'任務卡 · 可縮放至每張紙兩頁列印')}<div class="print-card"><p class="print-band">器材：${esc(s.equipment||'按場地調整')}</p><h3>怎樣做</h3><ol>${(s.steps||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ol><h3>一句口令</h3><p>${(s.cues||[]).map(esc).join('；')}</p><h3>同伴看甚麼</h3><p>${(s.observe||[]).map(esc).join('；')}</p><h3>簡化任務</h3><p>${esc(s.easier)}</p><h3>加深任務</h3><p>${esc(s.harder)}</p><h3>器材不足</h3><p>${esc(s.lowEquipment)}</p><h3>安全提醒</h3><p>${esc(s.safety)}</p></div><p class="print-note">此任務屬教學設計；縮場、餵球、接住再打及任務計次均須與正式比賽規則區分。是否加深難度由當堂觀察決定。</p><div class="print-row"><span>組別：________</span><span>本輪角色：________________</span></div><div class="write-area">我們觀察到：<br><br></div><div class="print-spacer"></div><div class="write-area">下一輪只改一件事：<br><br></div></section>`);})}return pages.join('')}
+function makeObservation(){return`<section class="print-page">${printHeader('同儕觀察表｜基本技術與雙打','課堂形成性回饋 · 非官方評核表')}<div class="print-row"><span>日期：____________</span><span>組別：______</span></div><div class="print-row"><span>練習者：________________</span><span>觀察者：________________</span></div><p>任務／技術：________________________　觀察時段：____________</p><table class="print-table"><thead><tr><th style="width:46%">觀察焦點（按本次任務選擇）</th><th>觀察到</th><th>未觀察到</th><th>未有機會</th></tr></thead><tbody><tr><td>保持安全距離；停球後才收球</td><td>□</td><td>□</td><td>□</td></tr><tr><td>準備姿勢及拍面能配合來球</td><td>□</td><td>□</td><td>□</td></tr><tr><td>嘗試用短口令所要求的動作</td><td>□</td><td>□</td><td>□</td></tr><tr><td>依兩次落地及非截擊區規則行動</td><td>□</td><td>□</td><td>□</td></tr><tr><td>與同伴呼叫、配合及互相補位</td><td>□</td><td>□</td><td>□</td></tr></tbody></table><p class="print-note">只記本次看到的行為；「未觀察到」不等於不會做，「未有機會」不作能力判定。</p><h3>事實紀錄</h3><div class="write-area">我看到／聽到：<br><br></div><div class="print-spacer"></div><h3>一項具體回饋</h3><div class="write-area">下一球試試：<br><br></div><div class="print-spacer"></div><h3>再試後的變化</h3><div class="write-area">重試次數：______　我觀察到：<br><br></div><div class="print-spacer"></div><p>練習者的下一步：________________________________________________</p></section><section class="print-page">${printHeader('同儕觀察表｜學生教練','每人5分鐘 · 依現場觀察記錄')}<div class="print-row"><span>日期：____________</span><span>組別：______</span></div><div class="print-row"><span>學生教練：________________</span><span>觀察者：________________</span></div><p>指導目標：____________________________________________________</p><table class="print-table"><thead><tr><th style="width:46%">可觀察行為</th><th>觀察到</th><th>未觀察到</th><th>未有機會</th></tr></thead><tbody><tr><td>先交代安全區域及停球口令</td><td>□</td><td>□</td><td>□</td></tr><tr><td>把目標說得簡短清楚</td><td>□</td><td>□</td><td>□</td></tr><tr><td>示範一個重點，同伴看得到</td><td>□</td><td>□</td><td>□</td></tr><tr><td>安排每位同伴參與，減少輪候</td><td>□</td><td>□</td><td>□</td></tr><tr><td>根據所見給一項可實踐回饋</td><td>□</td><td>□</td><td>□</td></tr><tr><td>讓同伴再試，並按需要調整任務</td><td>□</td><td>□</td><td>□</td></tr></tbody></table><h3>我聽到的有效口令／回饋</h3><div class="write-area"><br><br></div><div class="print-spacer"></div><h3>一項可改善的教學安排</h3><div class="write-area"><br><br></div><div class="print-spacer"></div><h3>學生教練自我反思</h3><div class="write-area">我下次會保留：<br><br>我下次會改變：</div><p class="print-note" style="margin-top:6mm">此表只供課堂形成性回饋。無官方權重、等級或合格線；不代替課程提供機構的正式評核文件。</p></section>`}
+function doPrint(html){$('print-content').innerHTML=html;setTimeout(()=>window.print(),70)}$('print-current-cards').onclick=()=>doPrint(makePrintCards([session]));$('print-all-cards').onclick=()=>doPrint(makePrintCards(['1','2']));$('print-observation').onclick=()=>doPrint(makeObservation());$('print-observation-coach').onclick=()=>doPrint(makeObservation());window.addEventListener('beforeprint',()=>{if(!$('print-content').innerHTML)$('print-content').innerHTML=makeObservation()});window.addEventListener('afterprint',()=>{$('print-content').innerHTML=''});
+document.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>{const target=$(b.dataset.zoom);$('zoom-content').innerHTML=target.innerHTML.replaceAll(/court-arrow-(\d+)/g,'court-arrow-$1-zoom');$('zoom-title').textContent=b.dataset.zoom==='tactic-court'?'戰術站位示意':b.dataset.zoom==='score-court'?'雙打計分站位':'球例情境示意';if($('zoom-dialog').showModal)$('zoom-dialog').showModal();else toast('此瀏覽器不支援放大視窗；可使用瀏覽器縮放。')});$('zoom-close').onclick=()=>$('zoom-dialog').close();$('zoom-dialog').addEventListener('close',()=>{$('zoom-content').innerHTML=''});$('zoom-dialog').addEventListener('click',e=>{if(e.target===$('zoom-dialog'))$('zoom-dialog').close()});
+renderOverview();renderAnim();renderTechniques();renderStations();renderRotation();updateTimer();renderScore();renderQuiz();
+window.TI27={data:DATA,getTimer:()=>({...timer}),getScore:()=>JSON.parse(JSON.stringify(score)),setSession,showView,renderAnim,makePrintCards,makeObservation};
+</script>
+</body>
+</html>
